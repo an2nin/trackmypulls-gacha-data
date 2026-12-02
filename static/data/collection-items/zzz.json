@@ -145,6 +145,14 @@
       }
     },
     {
+      "id": 1651,
+      "name": "Kafka",
+      "quality": "4",
+      "attributes": {
+        "specialties": "anomaly"
+      }
+    },
+    {
       "id": 1101,
       "name": "Koleda",
       "quality": "4",
@@ -281,6 +289,14 @@
       }
     },
     {
+      "id": 1661,
+      "name": "Robin",
+      "quality": "4",
+      "attributes": {
+        "specialties": "defense"
+      }
+    },
+    {
       "id": 1621,
       "name": "Roxy",
       "quality": "4",
@@ -341,6 +357,14 @@
       "attributes": {
         "elements": "physical",
         "specialties": "rupture"
+      }
+    },
+    {
+      "id": 1601,
+      "name": "Sunbringer",
+      "quality": "4",
+      "attributes": {
+        "specialties": "armorer"
       }
     },
     {
@@ -634,6 +658,14 @@
       }
     },
     {
+      "id": 14160,
+      "name": "Dragonfire Mirage",
+      "quality": "4",
+      "attributes": {
+        "specialties": "armorer"
+      }
+    },
+    {
       "id": 14145,
       "name": "Dreamlit Hearth",
       "quality": "4",
@@ -730,6 +762,14 @@
       }
     },
     {
+      "id": 14166,
+      "name": "Iridescent Starsong",
+      "quality": "4",
+      "attributes": {
+        "specialties": "defense"
+      }
+    },
+    {
       "id": 14156,
       "name": "Joyau Dore",
       "quality": "4",
@@ -807,6 +847,14 @@
       "quality": "4",
       "attributes": {
         "specialties": "rupture"
+      }
+    },
+    {
+      "id": 14165,
+      "name": "Requiem Araneae",
+      "quality": "4",
+      "attributes": {
+        "specialties": "anomaly"
       }
     },
     {
@@ -1382,6 +1430,12 @@
       "attributes": {}
     },
     {
+      "id": 54024,
+      "name": "Sleepwalkerboo",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
       "id": 54015,
       "name": "Snap",
       "quality": "4",
@@ -1518,6 +1572,12 @@
     {
       "id": 53001,
       "name": "Penguinboo",
+      "quality": "3",
+      "attributes": {}
+    },
+    {
+      "id": 54025,
+      "name": "Pom-Pom",
       "quality": "3",
       "attributes": {}
     },
