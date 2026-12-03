@@ -168,7 +168,8 @@ function Get-HistoryUrls {
 
     $found = [regex]::Matches(
         $Text,
-        'https://[A-Za-z0-9.\-]+\.hoyoverse\.com/common/gacha_record/api/getGachaLog\?[^\s"<>\x00]+'
+        # The endpoint name gets versioned over time (getGachaLog, getGachaLogV3, ...)
+        'https://[A-Za-z0-9.\-]+\.hoyoverse\.com/common/gacha_record/api/getGachaLog[A-Za-z0-9]*\?[^\s"<>\x00]+'
     )
 
     $urls = New-Object System.Collections.Generic.List[string]
