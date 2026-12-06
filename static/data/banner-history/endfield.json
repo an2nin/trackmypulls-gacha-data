@@ -89,7 +89,14 @@
       "version": "1.6",
       "phase": 2,
       "start": "2026-11-05",
-      "end": "2026-11-26"
+      "end": "2026-11-24"
+    },
+    {
+      "id": "1.7-1",
+      "version": "1.7",
+      "phase": 1,
+      "start": "2026-11-25",
+      "end": "2027-01-07"
     }
   ],
   "characters": [
@@ -120,6 +127,10 @@
         {
           "phase": "1.2-1",
           "banner": "Fest of Brilliance"
+        },
+        {
+          "phase": "1.7-1",
+          "banner": "To Every Wish Adrift"
         }
       ]
     },
@@ -161,6 +172,10 @@
         {
           "phase": "1.1-2",
           "banner": "Wolf Pearl"
+        },
+        {
+          "phase": "1.7-1",
+          "banner": "Precious Scarlet"
         }
       ]
     },
@@ -270,6 +285,17 @@
         {
           "phase": "1.6-2",
           "banner": "The Hearth Fire Beckons the Starry Flow"
+        }
+      ]
+    },
+    {
+      "name": "Kay",
+      "quality": "6",
+      "element": "nature",
+      "runs": [
+        {
+          "phase": "1.7-1",
+          "banner": "Anvil, Backpack, Plus A Pot o'Honey"
         }
       ]
     }
