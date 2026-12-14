@@ -1129,5 +1129,164 @@
         }
       }
     ]
+  },
+  {
+    "slug": "sp",
+    "name": "Silver Palace",
+    "shortName": "Silver Palace",
+    "description": "Gacha Game",
+    "gachaTerm": "Revelation",
+    "image": "",
+    "website": "https://silverpalacegame.com/",
+    "developer": "Happy Elements",
+    "status": "draft",
+    "features": {
+      "globalStats": false,
+      "import": true,
+      "allowImportRefresh": false,
+      "manualEntry": false,
+      "bannerHistory": false
+    },
+    "itemTypes": [
+      {
+        "name": "characters",
+        "label": "Characters",
+        "icon": "character",
+        "mappedTo": "c",
+        "rarities": [
+          "5",
+          "4"
+        ],
+        "attrs": [],
+        "forceIds": true
+      },
+      {
+        "name": "weapons",
+        "label": "Motives",
+        "icon": "weapon",
+        "mappedTo": "w",
+        "rarities": [
+          "5",
+          "4"
+        ],
+        "attrs": [],
+        "forceIds": true
+      }
+    ],
+    "attrTypes": [],
+    "collectionConfig": {
+      "characters": {
+        "countOffset": -1,
+        "countLabel": "C"
+      },
+      "weapons": {
+        "countOffset": 0,
+        "countLabel": "R"
+      }
+    },
+    "mappings": {
+      "characters": {
+        "matchedAs": "Character",
+        "storedAs": "c"
+      },
+      "weapons": {
+        "matchedAs": "Motives",
+        "storedAs": "w"
+      }
+    },
+    "rarities": [
+      {
+        "name": "5",
+        "label": "5✦",
+        "styles": "yellow"
+      },
+      {
+        "name": "4",
+        "label": "4✦",
+        "styles": "purple"
+      },
+      {
+        "name": "3",
+        "label": "3✦",
+        "styles": "blue"
+      }
+    ],
+    "banners": [
+      {
+        "id": "limited",
+        "pool_id": 2001,
+        "name": "Limited-Time Repertoire",
+        "currency": "unknown",
+        "duration": "limited",
+        "icon": "character",
+        "rate": 0.8,
+        "pityMaxByRarity": {
+          "4": 10,
+          "5": 100
+        },
+        "isActive": true,
+        "topResetPityForAll": true
+      },
+      {
+        "id": "limited_motive",
+        "pool_id": 3001,
+        "name": "Limited-Time Motive",
+        "currency": "unknown",
+        "duration": "limited",
+        "icon": "weapon",
+        "rate": 0.8,
+        "pityMaxByRarity": {
+          "4": 10,
+          "5": 80
+        },
+        "isActive": true,
+        "topResetPityForAll": true
+      },
+      {
+        "id": "standard",
+        "pool_id": 1001,
+        "name": "Standard Repertoire",
+        "currency": "simulation_shot",
+        "duration": "permanent",
+        "icon": "character",
+        "rate": 0.8,
+        "pityMaxByRarity": {
+          "4": 10,
+          "5": 80
+        },
+        "isActive": true,
+        "topResetPityForAll": true
+      },
+      {
+        "id": "monologue",
+        "pool_id": 1002,
+        "name": "Monologue",
+        "currency": "simulation_shot",
+        "duration": "permanent",
+        "icon": "weapon",
+        "rate": 0.8,
+        "pityMaxByRarity": {
+          "4": 10,
+          "5": 80
+        },
+        "isActive": true,
+        "topResetPityForAll": true
+      },
+      {
+        "id": "debut",
+        "pool_id": 4001,
+        "name": "Debut Performance",
+        "currency": "unknown",
+        "duration": "permanent",
+        "icon": "character",
+        "rate": 0.8,
+        "pityMaxByRarity": {
+          "4": 10,
+          "5": 50
+        },
+        "isActive": true,
+        "topResetPityForAll": true
+      }
+    ]
   }
 ]
