@@ -598,7 +598,10 @@ export const GAMES = [
           '5',
           '4',
         ],
-        attrs: [],
+        attrs: [
+          'elements',
+          'identities',
+        ],
         forceIds: true,
       },
       {
@@ -614,7 +617,35 @@ export const GAMES = [
         forceIds: true,
       },
     ],
-    attrTypes: [],
+    attrTypes: [
+      {
+        name: 'elements',
+        label: 'Reactor Attributes',
+        icon: 'element',
+        values: [
+          'ignis',
+          'glacies',
+          'fulmen',
+          'gravitas',
+          'radiatio',
+          'alba',
+          'ferrugo',
+        ],
+      },
+      {
+        name: 'identities',
+        label: 'Identities',
+        icon: 'class',
+        values: [
+          'hero',
+          'guardian',
+          'witness',
+          'outlaw',
+          'victim',
+          'saviour',
+        ],
+      },
+    ],
     collectionConfig: {
       characters: {
         countOffset: -1,

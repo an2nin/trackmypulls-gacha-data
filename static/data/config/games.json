@@ -1157,7 +1157,10 @@
           "5",
           "4"
         ],
-        "attrs": [],
+        "attrs": [
+          "elements",
+          "identities"
+        ],
         "forceIds": true
       },
       {
@@ -1173,7 +1176,35 @@
         "forceIds": true
       }
     ],
-    "attrTypes": [],
+    "attrTypes": [
+      {
+        "name": "elements",
+        "label": "Reactor Attributes",
+        "icon": "element",
+        "values": [
+          "ignis",
+          "glacies",
+          "fulmen",
+          "gravitas",
+          "radiatio",
+          "alba",
+          "ferrugo"
+        ]
+      },
+      {
+        "name": "identities",
+        "label": "Identities",
+        "icon": "class",
+        "values": [
+          "hero",
+          "guardian",
+          "witness",
+          "outlaw",
+          "victim",
+          "saviour"
+        ]
+      }
+    ],
     "collectionConfig": {
       "characters": {
         "countOffset": -1,
