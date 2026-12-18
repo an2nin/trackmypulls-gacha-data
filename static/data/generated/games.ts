@@ -285,7 +285,7 @@ export const GAMES = [
     image: '',
     website: 'https://zenless.hoyoverse.com/en-us/',
     developer: 'miHoYo',
-    status: 'beta',
+    status: 'live',
     features: {
       globalStats: true,
       import: true,
