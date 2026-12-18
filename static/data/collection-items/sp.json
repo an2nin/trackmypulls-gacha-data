@@ -1,0 +1,423 @@
+{
+  "characters": [
+    {
+      "name": "Cinderella",
+      "quality": "5",
+      "attributes": {
+        "elements": "ignis",
+        "identities": "outlaw"
+      }
+    },
+    {
+      "name": "Cynthia II",
+      "quality": "5",
+      "attributes": {
+        "elements": "alba",
+        "identities": "witness"
+      }
+    },
+    {
+      "name": "Gratia",
+      "quality": "5",
+      "attributes": {
+        "elements": "glacies",
+        "identities": "guardian"
+      }
+    },
+    {
+      "name": "Morgane",
+      "quality": "5",
+      "attributes": {
+        "elements": "ferrugo",
+        "identities": "victim"
+      }
+    },
+    {
+      "name": "Red Rose",
+      "quality": "5",
+      "attributes": {
+        "elements": "ignis",
+        "identities": "saviour"
+      }
+    },
+    {
+      "name": "Rex",
+      "quality": "5",
+      "attributes": {
+        "elements": "fulmen",
+        "identities": "hero"
+      }
+    },
+    {
+      "name": "Tinsley",
+      "quality": "5",
+      "attributes": {
+        "elements": "alba",
+        "identities": "guardian"
+      }
+    },
+    {
+      "name": "Alf",
+      "quality": "4",
+      "attributes": {
+        "elements": "ignis",
+        "identities": "hero"
+      }
+    },
+    {
+      "name": "Argos",
+      "quality": "4",
+      "attributes": {
+        "elements": "glacies",
+        "identities": "witness"
+      }
+    },
+    {
+      "name": "Bentham",
+      "quality": "4",
+      "attributes": {
+        "elements": "glacies",
+        "identities": "outlaw"
+      }
+    },
+    {
+      "name": "Captain Kaboom",
+      "quality": "4",
+      "attributes": {
+        "elements": "radiatio",
+        "identities": "saviour"
+      }
+    },
+    {
+      "name": "Cordelia",
+      "quality": "4",
+      "attributes": {
+        "elements": "ignis",
+        "identities": "victim"
+      }
+    },
+    {
+      "name": "Feys",
+      "quality": "4",
+      "attributes": {
+        "elements": "gravitas",
+        "identities": "guardian"
+      }
+    },
+    {
+      "name": "Firtho",
+      "quality": "4",
+      "attributes": {
+        "elements": "radiatio",
+        "identities": "guardian"
+      }
+    },
+    {
+      "name": "Grimm",
+      "quality": "4",
+      "attributes": {
+        "elements": "fulmen",
+        "identities": "witness"
+      }
+    },
+    {
+      "name": "Gucia",
+      "quality": "4",
+      "attributes": {
+        "elements": "alba",
+        "identities": "saviour"
+      }
+    },
+    {
+      "name": "Lorin",
+      "quality": "4",
+      "attributes": {
+        "elements": "fulmen",
+        "identities": "guardian"
+      }
+    },
+    {
+      "name": "Skink",
+      "quality": "4",
+      "attributes": {
+        "elements": "radiatio",
+        "identities": "outlaw"
+      }
+    },
+    {
+      "name": "Susan",
+      "quality": "4",
+      "attributes": {
+        "elements": "gravitas",
+        "identities": "guardian"
+      }
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Riddle of Daydreaming (I)",
+      "quality": "5",
+      "attributes": {}
+    },
+    {
+      "name": "Riddle of the Other Half",
+      "quality": "5",
+      "attributes": {}
+    },
+    {
+      "name": "The Bloodbath Mystery",
+      "quality": "5",
+      "attributes": {}
+    },
+    {
+      "name": "The Burning Stone Mystery",
+      "quality": "5",
+      "attributes": {}
+    },
+    {
+      "name": "The Chivalry Mystery",
+      "quality": "5",
+      "attributes": {}
+    },
+    {
+      "name": "The Cinderella Mystery",
+      "quality": "5",
+      "attributes": {}
+    },
+    {
+      "name": "The Little Mermaid Mystery",
+      "quality": "5",
+      "attributes": {}
+    },
+    {
+      "name": "The Little Red Riding Hood Mystery",
+      "quality": "5",
+      "attributes": {}
+    },
+    {
+      "name": "The Love and Death Mystery",
+      "quality": "5",
+      "attributes": {}
+    },
+    {
+      "name": "The Ordinance Mystery",
+      "quality": "5",
+      "attributes": {}
+    },
+    {
+      "name": "The Peter Pan Mystery",
+      "quality": "5",
+      "attributes": {}
+    },
+    {
+      "name": "The Sleeping Beauty Mystery",
+      "quality": "5",
+      "attributes": {}
+    },
+    {
+      "name": "The Snow White Mystery",
+      "quality": "5",
+      "attributes": {}
+    },
+    {
+      "name": "The Unrecognised Gear Mystery",
+      "quality": "5",
+      "attributes": {}
+    },
+    {
+      "name": "Riddle of Curiosity",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "Riddle of Formalism",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "Riddle of Sincerity",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "Riddle of the Nightmare",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Adolescence Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Buried Coffin Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Burned to Cinders Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Bygone Saint Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Clever Tricks Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Conjuring Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Empty Armour Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Entwined Fates Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Evermore Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Festival Drinks Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Fine Stitches Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Flashbulb Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Formalism Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Hatching Fledgling Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Hunted Hunter Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Hunting Eye Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Ivory Tower Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Lucidity Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Mechanical Creations Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Mind Palace Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Primordial Mother Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Prosperity Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Remembered Figure Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Resurrection Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Rite of Awakening Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Scaled Sojourner Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Silent Rain Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Soulless Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Stolen Silver Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Toiling Bees Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Undying Flesh Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Wild Ones Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Wingbeats Among Towers Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Withering Violets Mystery",
+      "quality": "4",
+      "attributes": {}
+    },
+    {
+      "name": "The Would-Be Adult Mystery",
+      "quality": "4",
+      "attributes": {}
+    }
+  ]
+}

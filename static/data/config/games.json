@@ -1160,8 +1160,7 @@
         "attrs": [
           "elements",
           "identities"
-        ],
-        "forceIds": true
+        ]
       },
       {
         "name": "weapons",
@@ -1172,8 +1171,7 @@
           "5",
           "4"
         ],
-        "attrs": [],
-        "forceIds": true
+        "attrs": []
       }
     ],
     "attrTypes": [
@@ -1221,7 +1219,7 @@
         "storedAs": "c"
       },
       "weapons": {
-        "matchedAs": "Motives",
+        "matchedAs": "Motive",
         "storedAs": "w"
       }
     },

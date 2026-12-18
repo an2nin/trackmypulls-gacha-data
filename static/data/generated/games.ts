@@ -602,7 +602,6 @@ export const GAMES = [
           'elements',
           'identities',
         ],
-        forceIds: true,
       },
       {
         name: 'weapons',
@@ -614,7 +613,6 @@ export const GAMES = [
           '4',
         ],
         attrs: [],
-        forceIds: true,
       },
     ],
     attrTypes: [
@@ -662,7 +660,7 @@ export const GAMES = [
         storedAs: 'c',
       },
       weapons: {
-        matchedAs: 'Motives',
+        matchedAs: 'Motive',
         storedAs: 'w',
       },
     },
