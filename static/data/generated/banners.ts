@@ -659,9 +659,9 @@ export const BANNERS = {
       topResetPityForAll: true,
     },
     {
-      id: 'limited_motive',
+      id: 'limited_monologue',
       pool_id: 3001,
-      name: 'Limited-Time Motive',
+      name: 'Limited-Time Monologue',
       currency: 'unknown',
       duration: 'limited',
       icon: 'weapon',
@@ -689,9 +689,9 @@ export const BANNERS = {
       topResetPityForAll: true,
     },
     {
-      id: 'monologue',
+      id: 'standard_monologue',
       pool_id: 1002,
-      name: 'Monologue',
+      name: 'Standard Monologue',
       currency: 'simulation_shot',
       duration: 'permanent',
       icon: 'weapon',
