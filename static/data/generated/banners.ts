@@ -674,7 +674,7 @@ export const BANNERS = {
       topResetPityForAll: true,
     },
     {
-      id: 'standard',
+      id: 'standard_repertoire',
       pool_id: 1001,
       name: 'Standard Repertoire',
       currency: 'simulation_shot',
@@ -689,9 +689,9 @@ export const BANNERS = {
       topResetPityForAll: true,
     },
     {
-      id: 'monologue',
+      id: 'standard_monologue',
       pool_id: 1002,
-      name: 'Monologue',
+      name: 'Standard Monologue',
       currency: 'simulation_shot',
       duration: 'permanent',
       icon: 'weapon',

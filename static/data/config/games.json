@@ -1272,7 +1272,7 @@
         "topResetPityForAll": true
       },
       {
-        "id": "standard",
+        "id": "standard_repertoire",
         "pool_id": 1001,
         "name": "Standard Repertoire",
         "currency": "simulation_shot",
