@@ -1139,7 +1139,7 @@
     "image": "",
     "website": "https://silverpalacegame.com/",
     "developer": "Happy Elements",
-    "status": "draft",
+    "status": "beta",
     "features": {
       "globalStats": false,
       "import": true,
