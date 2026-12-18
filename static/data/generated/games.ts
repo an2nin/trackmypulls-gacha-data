@@ -434,6 +434,138 @@ export const GAMES = [
     ],
   },
   {
+    slug: 'sp',
+    name: 'Silver Palace',
+    shortName: 'Silver Palace',
+    description: 'Gacha Game',
+    gachaTerm: 'Revelation',
+    image: '',
+    website: 'https://silverpalacegame.com/',
+    developer: 'Happy Elements',
+    status: 'beta',
+    features: {
+      globalStats: false,
+      import: true,
+      allowImportRefresh: false,
+      manualEntry: false,
+      bannerHistory: false,
+    },
+    itemTypes: [
+      {
+        name: 'characters',
+        label: 'Characters',
+        icon: 'character',
+        mappedTo: 'c',
+        rarities: [
+          '5',
+          '4',
+        ],
+        attrs: [
+          'elements',
+          'identities',
+        ],
+      },
+      {
+        name: 'weapons',
+        label: 'Motives',
+        icon: 'weapon',
+        mappedTo: 'w',
+        rarities: [
+          '5',
+          '4',
+        ],
+        attrs: [],
+      },
+    ],
+    attrTypes: [
+      {
+        name: 'elements',
+        label: 'Reactor Attributes',
+        icon: 'element',
+        values: [
+          'ignis',
+          'glacies',
+          'fulmen',
+          'gravitas',
+          'radiatio',
+          'alba',
+          'ferrugo',
+        ],
+      },
+      {
+        name: 'identities',
+        label: 'Identities',
+        icon: 'class',
+        values: [
+          'hero',
+          'guardian',
+          'witness',
+          'outlaw',
+          'victim',
+          'saviour',
+        ],
+      },
+    ],
+    collectionConfig: {
+      characters: {
+        countOffset: -1,
+        countLabel: 'C',
+      },
+      weapons: {
+        countOffset: 0,
+        countLabel: 'R',
+      },
+    },
+    mappings: {
+      characters: {
+        matchedAs: 'Character',
+        storedAs: 'c',
+      },
+      weapons: {
+        matchedAs: 'Motive',
+        storedAs: 'w',
+      },
+    },
+    rarities: [
+      {
+        name: '5',
+        label: '5✦',
+        styles: {
+          text: 'text-yellow-400',
+          background: 'bg-yellow-500',
+          gradientFrom: 'from-orange-500',
+          gradientTo: 'to-yellow-500',
+          border: 'border-yellow-500',
+          glow: 'shadow-[0_0_15px_rgba(234,179,8,0.5)] hover:shadow-[0_0_20px_rgba(234,179,8,0.7)]',
+        },
+      },
+      {
+        name: '4',
+        label: '4✦',
+        styles: {
+          text: 'text-purple-400',
+          background: 'bg-purple-500',
+          gradientFrom: 'from-indigo-500',
+          gradientTo: 'to-purple-500',
+          border: 'border-purple-500',
+          glow: 'shadow-[0_0_10px_rgba(168,85,247,0.45)] hover:shadow-[0_0_15px_rgba(168,85,247,0.65)]',
+        },
+      },
+      {
+        name: '3',
+        label: '3✦',
+        styles: {
+          text: 'text-blue-400',
+          background: 'bg-blue-500',
+          gradientFrom: 'from-blue-500',
+          gradientTo: 'to-cyan-500',
+          border: 'border-blue-500',
+          glow: 'shadow-[0_0_8px_rgba(59,130,246,0.4)] hover:shadow-[0_0_12px_rgba(59,130,246,0.6)]',
+        },
+      },
+    ],
+  },
+  {
     slug: 'hsr',
     name: 'Honkai Star Rail',
     shortName: 'HSR',
@@ -529,138 +661,6 @@ export const GAMES = [
       },
       weapons: {
         matchedAs: 'Light Cone',
-        storedAs: 'w',
-      },
-    },
-    rarities: [
-      {
-        name: '5',
-        label: '5✦',
-        styles: {
-          text: 'text-yellow-400',
-          background: 'bg-yellow-500',
-          gradientFrom: 'from-orange-500',
-          gradientTo: 'to-yellow-500',
-          border: 'border-yellow-500',
-          glow: 'shadow-[0_0_15px_rgba(234,179,8,0.5)] hover:shadow-[0_0_20px_rgba(234,179,8,0.7)]',
-        },
-      },
-      {
-        name: '4',
-        label: '4✦',
-        styles: {
-          text: 'text-purple-400',
-          background: 'bg-purple-500',
-          gradientFrom: 'from-indigo-500',
-          gradientTo: 'to-purple-500',
-          border: 'border-purple-500',
-          glow: 'shadow-[0_0_10px_rgba(168,85,247,0.45)] hover:shadow-[0_0_15px_rgba(168,85,247,0.65)]',
-        },
-      },
-      {
-        name: '3',
-        label: '3✦',
-        styles: {
-          text: 'text-blue-400',
-          background: 'bg-blue-500',
-          gradientFrom: 'from-blue-500',
-          gradientTo: 'to-cyan-500',
-          border: 'border-blue-500',
-          glow: 'shadow-[0_0_8px_rgba(59,130,246,0.4)] hover:shadow-[0_0_12px_rgba(59,130,246,0.6)]',
-        },
-      },
-    ],
-  },
-  {
-    slug: 'sp',
-    name: 'Silver Palace',
-    shortName: 'Silver Palace',
-    description: 'Gacha Game',
-    gachaTerm: 'Revelation',
-    image: '',
-    website: 'https://silverpalacegame.com/',
-    developer: 'Happy Elements',
-    status: 'draft',
-    features: {
-      globalStats: false,
-      import: true,
-      allowImportRefresh: false,
-      manualEntry: false,
-      bannerHistory: false,
-    },
-    itemTypes: [
-      {
-        name: 'characters',
-        label: 'Characters',
-        icon: 'character',
-        mappedTo: 'c',
-        rarities: [
-          '5',
-          '4',
-        ],
-        attrs: [
-          'elements',
-          'identities',
-        ],
-      },
-      {
-        name: 'weapons',
-        label: 'Motives',
-        icon: 'weapon',
-        mappedTo: 'w',
-        rarities: [
-          '5',
-          '4',
-        ],
-        attrs: [],
-      },
-    ],
-    attrTypes: [
-      {
-        name: 'elements',
-        label: 'Reactor Attributes',
-        icon: 'element',
-        values: [
-          'ignis',
-          'glacies',
-          'fulmen',
-          'gravitas',
-          'radiatio',
-          'alba',
-          'ferrugo',
-        ],
-      },
-      {
-        name: 'identities',
-        label: 'Identities',
-        icon: 'class',
-        values: [
-          'hero',
-          'guardian',
-          'witness',
-          'outlaw',
-          'victim',
-          'saviour',
-        ],
-      },
-    ],
-    collectionConfig: {
-      characters: {
-        countOffset: -1,
-        countLabel: 'C',
-      },
-      weapons: {
-        countOffset: 0,
-        countLabel: 'R',
-      },
-    },
-    mappings: {
-      characters: {
-        matchedAs: 'Character',
-        storedAs: 'c',
-      },
-      weapons: {
-        matchedAs: 'Motive',
         storedAs: 'w',
       },
     },
