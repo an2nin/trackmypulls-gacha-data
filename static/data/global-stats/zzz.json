@@ -1,0 +1,1426 @@
+{
+  "game": "zzz",
+  "updatedAt": "2026-12-18T20:49:09.145Z",
+  "summary": {
+    "players": 92,
+    "totalPulls": 101075,
+    "topRarityPulls": 1788,
+    "estimated": {
+      "players": 1303,
+      "totalPulls": 963882,
+      "topRarityPulls": 17035,
+      "coverage": 0.985
+    }
+  },
+  "banners": {
+    "exclusive": {
+      "players": 92,
+      "totalPulls": 45905,
+      "rarities": {
+        "3": {
+          "count": 6606,
+          "rate": 14.39,
+          "avgPity": 6.4,
+          "pityDistribution": [
+            713,
+            602,
+            577,
+            442,
+            430,
+            410,
+            315,
+            333,
+            265,
+            2514
+          ]
+        },
+        "4": {
+          "count": 742,
+          "rate": 1.62,
+          "avgPity": 59.8,
+          "pityDistribution": [
+            0,
+            5,
+            6,
+            6,
+            5,
+            5,
+            8,
+            4,
+            7,
+            5,
+            7,
+            7,
+            7,
+            2,
+            6,
+            4,
+            6,
+            1,
+            4,
+            7,
+            3,
+            2,
+            6,
+            3,
+            4,
+            4,
+            6,
+            4,
+            4,
+            6,
+            3,
+            7,
+            6,
+            1,
+            3,
+            3,
+            2,
+            3,
+            4,
+            6,
+            5,
+            7,
+            4,
+            5,
+            3,
+            2,
+            4,
+            5,
+            2,
+            1,
+            3,
+            5,
+            6,
+            1,
+            5,
+            4,
+            4,
+            2,
+            2,
+            8,
+            1,
+            6,
+            3,
+            3,
+            4,
+            7,
+            5,
+            3,
+            0,
+            6,
+            3,
+            3,
+            3,
+            34,
+            50,
+            68,
+            81,
+            59,
+            56,
+            40,
+            15,
+            20,
+            6,
+            3,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "fiftyFifty": {
+        "won": 280,
+        "lost": 240,
+        "winRate": 53.85
+      },
+      "topItems": [
+        {
+          "name": "Remielle",
+          "category": "c",
+          "quality": 4,
+          "count": 92,
+          "share": 12.4
+        },
+        {
+          "name": "Velina",
+          "category": "c",
+          "quality": 4,
+          "count": 66,
+          "share": 8.89
+        },
+        {
+          "name": "Lycaon",
+          "category": "c",
+          "quality": 4,
+          "count": 43,
+          "share": 5.8
+        },
+        {
+          "name": "Grace",
+          "category": "c",
+          "quality": 4,
+          "count": 36,
+          "share": 4.85
+        },
+        {
+          "name": "Rina",
+          "category": "c",
+          "quality": 4,
+          "count": 30,
+          "share": 4.04
+        },
+        {
+          "name": "Soldier 11",
+          "category": "c",
+          "quality": 4,
+          "count": 30,
+          "share": 4.04
+        },
+        {
+          "name": "Phoenix",
+          "category": "c",
+          "quality": 4,
+          "count": 29,
+          "share": 3.91
+        },
+        {
+          "name": "Severian",
+          "category": "c",
+          "quality": 4,
+          "count": 29,
+          "share": 3.91
+        },
+        {
+          "name": "Piper",
+          "category": "c",
+          "quality": 3,
+          "count": 818,
+          "share": 12.38
+        },
+        {
+          "name": "Nicole",
+          "category": "c",
+          "quality": 3,
+          "count": 677,
+          "share": 10.25
+        },
+        {
+          "name": "Manato",
+          "category": "c",
+          "quality": 3,
+          "count": 538,
+          "share": 8.14
+        },
+        {
+          "name": "Lucy",
+          "category": "c",
+          "quality": 3,
+          "count": 527,
+          "share": 7.98
+        },
+        {
+          "name": "Seth",
+          "category": "c",
+          "quality": 3,
+          "count": 525,
+          "share": 7.95
+        },
+        {
+          "name": "Pulchra",
+          "category": "c",
+          "quality": 3,
+          "count": 374,
+          "share": 5.66
+        },
+        {
+          "name": "Soukaku",
+          "category": "c",
+          "quality": 3,
+          "count": 358,
+          "share": 5.42
+        },
+        {
+          "name": "Corin",
+          "category": "c",
+          "quality": 3,
+          "count": 352,
+          "share": 5.33
+        }
+      ],
+      "estimated": {
+        "players": 1303,
+        "totalPulls": 435562,
+        "topItems": [
+          {
+            "name": "Remielle",
+            "category": "c",
+            "quality": 4,
+            "count": 1033,
+            "share": 14.68
+          },
+          {
+            "name": "Velina",
+            "category": "c",
+            "quality": 4,
+            "count": 596,
+            "share": 8.47
+          },
+          {
+            "name": "Lycaon",
+            "category": "c",
+            "quality": 4,
+            "count": 432,
+            "share": 6.13
+          },
+          {
+            "name": "Grace",
+            "category": "c",
+            "quality": 4,
+            "count": 371,
+            "share": 5.27
+          },
+          {
+            "name": "Claret",
+            "category": "c",
+            "quality": 4,
+            "count": 370,
+            "share": 5.26
+          },
+          {
+            "name": "Phoenix",
+            "category": "c",
+            "quality": 4,
+            "count": 311,
+            "share": 4.42
+          },
+          {
+            "name": "Yanagi",
+            "category": "c",
+            "quality": 4,
+            "count": 267,
+            "share": 3.8
+          },
+          {
+            "name": "Zhu Yuan",
+            "category": "c",
+            "quality": 4,
+            "count": 265,
+            "share": 3.77
+          },
+          {
+            "name": "Piper",
+            "category": "c",
+            "quality": 3,
+            "count": 8145,
+            "share": 12.99
+          },
+          {
+            "name": "Nicole",
+            "category": "c",
+            "quality": 3,
+            "count": 6491,
+            "share": 10.36
+          },
+          {
+            "name": "Manato",
+            "category": "c",
+            "quality": 3,
+            "count": 5071,
+            "share": 8.09
+          },
+          {
+            "name": "Seth",
+            "category": "c",
+            "quality": 3,
+            "count": 4981,
+            "share": 7.95
+          },
+          {
+            "name": "Lucy",
+            "category": "c",
+            "quality": 3,
+            "count": 4891,
+            "share": 7.8
+          },
+          {
+            "name": "Soukaku",
+            "category": "c",
+            "quality": 3,
+            "count": 3901,
+            "share": 6.22
+          },
+          {
+            "name": "Pulchra",
+            "category": "c",
+            "quality": 3,
+            "count": 3284,
+            "share": 5.24
+          },
+          {
+            "name": "Corin",
+            "category": "c",
+            "quality": 3,
+            "count": 3056,
+            "share": 4.88
+          }
+        ],
+        "coverage": 0.985
+      }
+    },
+    "wengine": {
+      "players": 77,
+      "totalPulls": 13538,
+      "rarities": {
+        "3": {
+          "count": 2474,
+          "rate": 18.27,
+          "avgPity": 5,
+          "pityDistribution": [
+            414,
+            340,
+            290,
+            254,
+            193,
+            174,
+            125,
+            100,
+            97,
+            485
+          ]
+        },
+        "4": {
+          "count": 268,
+          "rate": 1.98,
+          "avgPity": 48.7,
+          "pityDistribution": [
+            1,
+            0,
+            1,
+            3,
+            2,
+            5,
+            2,
+            5,
+            3,
+            2,
+            4,
+            2,
+            0,
+            6,
+            2,
+            0,
+            3,
+            2,
+            1,
+            5,
+            1,
+            5,
+            0,
+            2,
+            4,
+            1,
+            4,
+            3,
+            2,
+            3,
+            1,
+            3,
+            1,
+            1,
+            2,
+            7,
+            2,
+            4,
+            0,
+            6,
+            0,
+            0,
+            2,
+            4,
+            3,
+            0,
+            0,
+            2,
+            1,
+            2,
+            1,
+            0,
+            2,
+            1,
+            1,
+            1,
+            0,
+            0,
+            2,
+            9,
+            2,
+            4,
+            4,
+            4,
+            5,
+            19,
+            18,
+            15,
+            19,
+            21,
+            7,
+            11,
+            4,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "fiftyFifty": {
+        "won": 177,
+        "lost": 49,
+        "winRate": 78.32
+      },
+      "topItems": [
+        {
+          "name": "Ode of Resurrected Wings",
+          "category": "w",
+          "quality": 4,
+          "count": 58,
+          "share": 21.64
+        },
+        {
+          "name": "Joyau Dore",
+          "category": "w",
+          "quality": 4,
+          "count": 26,
+          "share": 9.7
+        },
+        {
+          "name": "Plume of Rebirth",
+          "category": "w",
+          "quality": 4,
+          "count": 15,
+          "share": 5.6
+        },
+        {
+          "name": "Crimson Thirst",
+          "category": "w",
+          "quality": 4,
+          "count": 11,
+          "share": 4.1
+        },
+        {
+          "name": "Dragonfire Mirage",
+          "category": "w",
+          "quality": 4,
+          "count": 10,
+          "share": 3.73
+        },
+        {
+          "name": "The Brimstone",
+          "category": "w",
+          "quality": 4,
+          "count": 10,
+          "share": 3.73
+        },
+        {
+          "name": "Fusion Compiler",
+          "category": "w",
+          "quality": 4,
+          "count": 9,
+          "share": 3.36
+        },
+        {
+          "name": "Incarcerating Grip",
+          "category": "w",
+          "quality": 4,
+          "count": 9,
+          "share": 3.36
+        },
+        {
+          "name": "Roaring Ride",
+          "category": "w",
+          "quality": 3,
+          "count": 373,
+          "share": 15.08
+        },
+        {
+          "name": "The Vault",
+          "category": "w",
+          "quality": 3,
+          "count": 351,
+          "share": 14.19
+        },
+        {
+          "name": "Kaboom the Cannon",
+          "category": "w",
+          "quality": 3,
+          "count": 258,
+          "share": 10.43
+        },
+        {
+          "name": "Peacekeeper - Specialized",
+          "category": "w",
+          "quality": 3,
+          "count": 228,
+          "share": 9.22
+        },
+        {
+          "name": "Grill O'Wisp",
+          "category": "w",
+          "quality": 3,
+          "count": 162,
+          "share": 6.55
+        },
+        {
+          "name": "Box Cutter",
+          "category": "w",
+          "quality": 3,
+          "count": 142,
+          "share": 5.74
+        },
+        {
+          "name": "Bashful Demon",
+          "category": "w",
+          "quality": 3,
+          "count": 117,
+          "share": 4.73
+        },
+        {
+          "name": "Housekeeper",
+          "category": "w",
+          "quality": 3,
+          "count": 100,
+          "share": 4.04
+        }
+      ],
+      "estimated": {
+        "players": 1018,
+        "totalPulls": 112618,
+        "topItems": [
+          {
+            "name": "Ode of Resurrected Wings",
+            "category": "w",
+            "quality": 4,
+            "count": 534,
+            "share": 23.94
+          },
+          {
+            "name": "Joyau Dore",
+            "category": "w",
+            "quality": 4,
+            "count": 233,
+            "share": 10.44
+          },
+          {
+            "name": "Plume of Rebirth",
+            "category": "w",
+            "quality": 4,
+            "count": 95,
+            "share": 4.28
+          },
+          {
+            "name": "The Brimstone",
+            "category": "w",
+            "quality": 4,
+            "count": 79,
+            "share": 3.54
+          },
+          {
+            "name": "Roaring Fur-nace",
+            "category": "w",
+            "quality": 4,
+            "count": 78,
+            "share": 3.48
+          },
+          {
+            "name": "Hailstorm Shrine",
+            "category": "w",
+            "quality": 4,
+            "count": 76,
+            "share": 3.43
+          },
+          {
+            "name": "Timeweaver",
+            "category": "w",
+            "quality": 4,
+            "count": 75,
+            "share": 3.37
+          },
+          {
+            "name": "Dragonfire Mirage",
+            "category": "w",
+            "quality": 4,
+            "count": 72,
+            "share": 3.21
+          },
+          {
+            "name": "Roaring Ride",
+            "category": "w",
+            "quality": 3,
+            "count": 3239,
+            "share": 15.74
+          },
+          {
+            "name": "The Vault",
+            "category": "w",
+            "quality": 3,
+            "count": 3109,
+            "share": 15.11
+          },
+          {
+            "name": "Peacekeeper - Specialized",
+            "category": "w",
+            "quality": 3,
+            "count": 1915,
+            "share": 9.31
+          },
+          {
+            "name": "Kaboom the Cannon",
+            "category": "w",
+            "quality": 3,
+            "count": 1911,
+            "share": 9.29
+          },
+          {
+            "name": "Grill O'Wisp",
+            "category": "w",
+            "quality": 3,
+            "count": 1376,
+            "share": 6.68
+          },
+          {
+            "name": "Bashful Demon",
+            "category": "w",
+            "quality": 3,
+            "count": 997,
+            "share": 4.84
+          },
+          {
+            "name": "Housekeeper",
+            "category": "w",
+            "quality": 3,
+            "count": 984,
+            "share": 4.78
+          },
+          {
+            "name": "Box Cutter",
+            "category": "w",
+            "quality": 3,
+            "count": 929,
+            "share": 4.52
+          }
+        ],
+        "coverage": 0.992
+      }
+    },
+    "stable": {
+      "players": 91,
+      "totalPulls": 12946,
+      "rarities": {
+        "3": {
+          "count": 1897,
+          "rate": 14.65,
+          "avgPity": 6.3,
+          "pityDistribution": [
+            224,
+            169,
+            149,
+            161,
+            120,
+            109,
+            88,
+            90,
+            92,
+            692
+          ]
+        },
+        "4": {
+          "count": 217,
+          "rate": 1.68,
+          "avgPity": 46.6,
+          "pityDistribution": [
+            6,
+            1,
+            5,
+            3,
+            6,
+            2,
+            3,
+            1,
+            4,
+            1,
+            2,
+            2,
+            4,
+            4,
+            7,
+            0,
+            1,
+            3,
+            4,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            2,
+            3,
+            1,
+            1,
+            4,
+            3,
+            2,
+            2,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            0,
+            2,
+            0,
+            1,
+            0,
+            1,
+            3,
+            19,
+            4,
+            1,
+            0,
+            2,
+            0,
+            0,
+            1,
+            1,
+            3,
+            1,
+            1,
+            0,
+            2,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            2,
+            0,
+            1,
+            9,
+            6,
+            15,
+            12,
+            5,
+            4,
+            11,
+            2,
+            3,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "fiftyFifty": null,
+      "topItems": [
+        {
+          "name": "Nekomata",
+          "category": "c",
+          "quality": 4,
+          "count": 27,
+          "share": 12.44
+        },
+        {
+          "name": "Grace",
+          "category": "c",
+          "quality": 4,
+          "count": 26,
+          "share": 11.98
+        },
+        {
+          "name": "The Restrained",
+          "category": "w",
+          "quality": 4,
+          "count": 21,
+          "share": 9.68
+        },
+        {
+          "name": "Steel Cushion",
+          "category": "w",
+          "quality": 4,
+          "count": 20,
+          "share": 9.22
+        },
+        {
+          "name": "Weeping Cradle",
+          "category": "w",
+          "quality": 4,
+          "count": 20,
+          "share": 9.22
+        },
+        {
+          "name": "Rina",
+          "category": "c",
+          "quality": 4,
+          "count": 19,
+          "share": 8.76
+        },
+        {
+          "name": "Koleda",
+          "category": "c",
+          "quality": 4,
+          "count": 18,
+          "share": 8.29
+        },
+        {
+          "name": "Fusion Compiler",
+          "category": "w",
+          "quality": 4,
+          "count": 15,
+          "share": 6.91
+        },
+        {
+          "name": "Anton",
+          "category": "c",
+          "quality": 3,
+          "count": 84,
+          "share": 4.43
+        },
+        {
+          "name": "Billy",
+          "category": "c",
+          "quality": 3,
+          "count": 79,
+          "share": 4.16
+        },
+        {
+          "name": "Ben",
+          "category": "c",
+          "quality": 3,
+          "count": 77,
+          "share": 4.06
+        },
+        {
+          "name": "Soukaku",
+          "category": "c",
+          "quality": 3,
+          "count": 76,
+          "share": 4.01
+        },
+        {
+          "name": "Nicole",
+          "category": "c",
+          "quality": 3,
+          "count": 75,
+          "share": 3.95
+        },
+        {
+          "name": "Corin",
+          "category": "c",
+          "quality": 3,
+          "count": 74,
+          "share": 3.9
+        },
+        {
+          "name": "Anby",
+          "category": "c",
+          "quality": 3,
+          "count": 72,
+          "share": 3.8
+        },
+        {
+          "name": "Piper",
+          "category": "c",
+          "quality": 3,
+          "count": 71,
+          "share": 3.74
+        }
+      ],
+      "estimated": {
+        "players": 1273,
+        "totalPulls": 130119,
+        "topItems": [
+          {
+            "name": "Nekomata",
+            "category": "c",
+            "quality": 4,
+            "count": 284,
+            "share": 13.04
+          },
+          {
+            "name": "Weeping Cradle",
+            "category": "w",
+            "quality": 4,
+            "count": 227,
+            "share": 10.43
+          },
+          {
+            "name": "Koleda",
+            "category": "c",
+            "quality": 4,
+            "count": 216,
+            "share": 9.9
+          },
+          {
+            "name": "Grace",
+            "category": "c",
+            "quality": 4,
+            "count": 212,
+            "share": 9.71
+          },
+          {
+            "name": "The Restrained",
+            "category": "w",
+            "quality": 4,
+            "count": 195,
+            "share": 8.93
+          },
+          {
+            "name": "Steel Cushion",
+            "category": "w",
+            "quality": 4,
+            "count": 185,
+            "share": 8.5
+          },
+          {
+            "name": "Rina",
+            "category": "c",
+            "quality": 4,
+            "count": 173,
+            "share": 7.92
+          },
+          {
+            "name": "The Brimstone",
+            "category": "w",
+            "quality": 4,
+            "count": 169,
+            "share": 7.73
+          },
+          {
+            "name": "Anton",
+            "category": "c",
+            "quality": 3,
+            "count": 798,
+            "share": 4.18
+          },
+          {
+            "name": "Ben",
+            "category": "c",
+            "quality": 3,
+            "count": 781,
+            "share": 4.1
+          },
+          {
+            "name": "Anby",
+            "category": "c",
+            "quality": 3,
+            "count": 777,
+            "share": 4.08
+          },
+          {
+            "name": "Billy",
+            "category": "c",
+            "quality": 3,
+            "count": 777,
+            "share": 4.08
+          },
+          {
+            "name": "Nicole",
+            "category": "c",
+            "quality": 3,
+            "count": 765,
+            "share": 4.01
+          },
+          {
+            "name": "Manato",
+            "category": "c",
+            "quality": 3,
+            "count": 754,
+            "share": 3.95
+          },
+          {
+            "name": "Soukaku",
+            "category": "c",
+            "quality": 3,
+            "count": 753,
+            "share": 3.95
+          },
+          {
+            "name": "Corin",
+            "category": "c",
+            "quality": 3,
+            "count": 700,
+            "share": 3.67
+          }
+        ],
+        "coverage": 0.978
+      }
+    },
+    "bangboo": {
+      "players": 89,
+      "totalPulls": 28686,
+      "rarities": {
+        "3": {
+          "count": 5203,
+          "rate": 18.14,
+          "avgPity": 5.1,
+          "pityDistribution": [
+            889,
+            703,
+            571,
+            492,
+            395,
+            359,
+            283,
+            241,
+            189,
+            1080
+          ]
+        },
+        "4": {
+          "count": 561,
+          "rate": 1.96,
+          "avgPity": 47.6,
+          "pityDistribution": [
+            10,
+            5,
+            1,
+            4,
+            4,
+            8,
+            2,
+            7,
+            11,
+            4,
+            8,
+            3,
+            6,
+            9,
+            5,
+            6,
+            4,
+            4,
+            5,
+            3,
+            3,
+            8,
+            7,
+            3,
+            2,
+            5,
+            0,
+            6,
+            6,
+            4,
+            8,
+            11,
+            7,
+            5,
+            1,
+            4,
+            5,
+            5,
+            7,
+            5,
+            3,
+            8,
+            8,
+            3,
+            5,
+            4,
+            3,
+            1,
+            5,
+            2,
+            3,
+            2,
+            8,
+            4,
+            3,
+            1,
+            3,
+            6,
+            5,
+            5,
+            5,
+            3,
+            2,
+            4,
+            16,
+            38,
+            29,
+            44,
+            44,
+            35,
+            19,
+            12,
+            8,
+            6,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "fiftyFifty": null,
+      "topItems": [
+        {
+          "name": "Ariel",
+          "category": "b",
+          "quality": 4,
+          "count": 124,
+          "share": 22.1
+        },
+        {
+          "name": "Ultra Jake",
+          "category": "b",
+          "quality": 4,
+          "count": 84,
+          "share": 14.97
+        },
+        {
+          "name": "Sprout",
+          "category": "b",
+          "quality": 4,
+          "count": 39,
+          "share": 6.95
+        },
+        {
+          "name": "Sharkboo",
+          "category": "b",
+          "quality": 4,
+          "count": 27,
+          "share": 4.81
+        },
+        {
+          "name": "Biggest Fan",
+          "category": "b",
+          "quality": 4,
+          "count": 26,
+          "share": 4.63
+        },
+        {
+          "name": "Butler",
+          "category": "b",
+          "quality": 4,
+          "count": 25,
+          "share": 4.46
+        },
+        {
+          "name": "Snap",
+          "category": "b",
+          "quality": 4,
+          "count": 25,
+          "share": 4.46
+        },
+        {
+          "name": "Sleepwalkerboo",
+          "category": "b",
+          "quality": 4,
+          "count": 24,
+          "share": 4.28
+        },
+        {
+          "name": "Devilboo",
+          "category": "b",
+          "quality": 3,
+          "count": 461,
+          "share": 8.86
+        },
+        {
+          "name": "Magnetiboo",
+          "category": "b",
+          "quality": 3,
+          "count": 457,
+          "share": 8.78
+        },
+        {
+          "name": "Boollseye",
+          "category": "b",
+          "quality": 3,
+          "count": 447,
+          "share": 8.59
+        },
+        {
+          "name": "Paperboo",
+          "category": "b",
+          "quality": 3,
+          "count": 435,
+          "share": 8.36
+        },
+        {
+          "name": "Electroboo",
+          "category": "b",
+          "quality": 3,
+          "count": 434,
+          "share": 8.34
+        },
+        {
+          "name": "Avocaboo",
+          "category": "b",
+          "quality": 3,
+          "count": 431,
+          "share": 8.28
+        },
+        {
+          "name": "Bagboo",
+          "category": "b",
+          "quality": 3,
+          "count": 428,
+          "share": 8.23
+        },
+        {
+          "name": "Exploreboo",
+          "category": "b",
+          "quality": 3,
+          "count": 428,
+          "share": 8.23
+        }
+      ],
+      "estimated": {
+        "players": 1214,
+        "totalPulls": 285583,
+        "topItems": [
+          {
+            "name": "Ariel",
+            "category": "b",
+            "quality": 4,
+            "count": 1388,
+            "share": 24.85
+          },
+          {
+            "name": "Ultra Jake",
+            "category": "b",
+            "quality": 4,
+            "count": 845,
+            "share": 15.13
+          },
+          {
+            "name": "Sprout",
+            "category": "b",
+            "quality": 4,
+            "count": 393,
+            "share": 7.04
+          },
+          {
+            "name": "Sharkboo",
+            "category": "b",
+            "quality": 4,
+            "count": 303,
+            "share": 5.43
+          },
+          {
+            "name": "Snap",
+            "category": "b",
+            "quality": 4,
+            "count": 295,
+            "share": 5.28
+          },
+          {
+            "name": "Biggest Fan",
+            "category": "b",
+            "quality": 4,
+            "count": 276,
+            "share": 4.93
+          },
+          {
+            "name": "Butler",
+            "category": "b",
+            "quality": 4,
+            "count": 274,
+            "share": 4.92
+          },
+          {
+            "name": "Robin",
+            "category": "b",
+            "quality": 4,
+            "count": 187,
+            "share": 3.34
+          },
+          {
+            "name": "Devilboo",
+            "category": "b",
+            "quality": 3,
+            "count": 4746,
+            "share": 9.16
+          },
+          {
+            "name": "Magnetiboo",
+            "category": "b",
+            "quality": 3,
+            "count": 4586,
+            "share": 8.85
+          },
+          {
+            "name": "Boollseye",
+            "category": "b",
+            "quality": 3,
+            "count": 4432,
+            "share": 8.56
+          },
+          {
+            "name": "Bagboo",
+            "category": "b",
+            "quality": 3,
+            "count": 4305,
+            "share": 8.31
+          },
+          {
+            "name": "Paperboo",
+            "category": "b",
+            "quality": 3,
+            "count": 4293,
+            "share": 8.29
+          },
+          {
+            "name": "Sumoboo",
+            "category": "b",
+            "quality": 3,
+            "count": 4287,
+            "share": 8.28
+          },
+          {
+            "name": "Cryboo",
+            "category": "b",
+            "quality": 3,
+            "count": 4270,
+            "share": 8.24
+          },
+          {
+            "name": "Penguinboo",
+            "category": "b",
+            "quality": 3,
+            "count": 4264,
+            "share": 8.23
+          }
+        ],
+        "coverage": 0.985
+      }
+    }
+  },
+  "methodology": {
+    "stalePlayers": 48,
+    "medianDaysSinceImport": 32,
+    "halfLifeWeeks": 52
+  }
+}
