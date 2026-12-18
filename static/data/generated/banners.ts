@@ -644,7 +644,7 @@ export const BANNERS = {
   ],
   sp: [
     {
-      id: 'limited',
+      id: 'limited_repertoire',
       pool_id: 2001,
       name: 'Limited-Time Repertoire',
       currency: 'unknown',
