@@ -864,6 +864,7 @@
     {
       "name": "Phoenix",
       "quality": "4",
+      "element": "fire",
       "runs": [
         {
           "phase": "3.3-1",
@@ -874,6 +875,7 @@
     {
       "name": "Severian",
       "quality": "4",
+      "element": "wind",
       "runs": [
         {
           "phase": "3.3-2",
@@ -944,7 +946,8 @@
           "banner": "Priceless Heart"
         },
         "2.7-2",
-        "3.0-2"
+        "3.0-2",
+        "3.4-1"
       ]
     },
     {
@@ -1098,7 +1101,8 @@
         {
           "phase": "3.1-2",
           "banner": "'Till the Ends of the Sky"
-        }
+        },
+        "3.4-1"
       ]
     },
     {
