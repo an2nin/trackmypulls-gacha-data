@@ -1,5 +1,6 @@
 export const GAMES = [
   {
+    key: 'wuwa',
     slug: 'wuwa',
     name: 'Wuthering Waves',
     shortName: 'WuWa',
@@ -132,6 +133,7 @@ export const GAMES = [
     ],
   },
   {
+    key: 'endfield',
     slug: 'endfield',
     name: 'Arknights: Endfield',
     shortName: 'Endfield',
@@ -277,6 +279,7 @@ export const GAMES = [
     ],
   },
   {
+    key: 'zzz',
     slug: 'zzz',
     name: 'Zenless Zone Zero',
     shortName: 'ZZZ',
@@ -434,7 +437,8 @@ export const GAMES = [
     ],
   },
   {
-    slug: 'sp',
+    key: 'sp',
+    slug: 'silver-palace',
     name: 'Silver Palace',
     shortName: 'Silver Palace',
     description: 'Gacha Game',
@@ -566,6 +570,7 @@ export const GAMES = [
     ],
   },
   {
+    key: 'hsr',
     slug: 'hsr',
     name: 'Honkai Star Rail',
     shortName: 'HSR',

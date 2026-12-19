@@ -1,5 +1,5 @@
 // scripts/funcs/games-converter.ts
-// Splits `config/games.json` into `generated/games.ts` (game info) and `generated/banners.ts` (banners keyed by slug).
+// Splits `config/games.json` into `generated/games.ts` (game info) and `generated/banners.ts` (banners keyed by game key).
 /// <reference types="node" />
 
 import fs from "node:fs";
@@ -7,7 +7,7 @@ import path from "node:path";
 import toTsLiteral from "./ts-literal";
 
 type Rarity = { name: string; label: string; styles: string };
-type Game = { slug: string; rarities: Rarity[]; banners: unknown[]; [key: string]: unknown };
+type Game = { key: string; slug: string; rarities: Rarity[]; banners: unknown[]; [key: string]: unknown };
 
 export default function convertGames(): void {
   const configDir = path.join(process.cwd(), "./static/data/config");
@@ -25,14 +25,14 @@ export default function convertGames(): void {
   const banners: Record<string, unknown[]> = {};
 
   const gamesInfo = games.map(({ banners: gameBanners, ...game }) => {
-    banners[game.slug] = gameBanners;
+    banners[game.key] = gameBanners;
 
     return {
       ...game,
       rarities: game.rarities.map((rarity) => {
         const styles = gachaColors[rarity.styles];
         if (!styles) {
-          throw new Error(`Unknown rarity style "${rarity.styles}" in game "${game.slug}"`);
+          throw new Error(`Unknown rarity style "${rarity.styles}" in game "${game.key}"`);
         }
         return { ...rarity, styles };
       }),

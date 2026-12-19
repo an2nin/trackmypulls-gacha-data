@@ -19,7 +19,7 @@ Make sure your change is consistent across the repo:
 - register the game in [`static/data/config/games.json`](./static/data/config/games.json) when adding a new game
 - add or update the matching game file in [`static/data/collection-items`](./static/data/collection-items)
 - add the required images under [`static/assets/images`](./static/assets/images)
-- keep slugs and folder names aligned between config, data files, and asset folders
+- keep game keys and folder names aligned between config, data files, and asset folders
 
 ## New game checklist
 

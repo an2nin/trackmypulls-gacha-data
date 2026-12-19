@@ -44,6 +44,15 @@ This repository may be useful if you are looking for:
 - [`static/assets/images`](./static/assets/images): per-game visual assets used by the frontend
 - [`static/import`](./static/import): per-game PowerShell import scripts (`{game}.ps1`) that the frontend tells users to run
 
+## Game Key and Slug
+
+Each game in `games.json` has two identifiers:
+
+- `key`: the game's permanent ID. It names its files (`collection-items/{key}.json`, `banner-history/{key}.json`, `global-stats/{key}.json`, `import/{key}.ps1`), its image folder, its entry in the generated `banners.ts`, and the data stored in players' browsers. Never change it once a game is released.
+- `slug`: the game's name in page URLs only (`/en/{slug}/tracker`). It's usually the same as `key`. If you change it, add a redirect in the frontend.
+
+Silver Palace, for example, has the key `sp` and the slug `silver-palace`.
+
 ## Contributing
 
 Contributions are intended to happen here.
@@ -69,9 +78,9 @@ Keep config, data, and assets aligned so the frontend can consume the new entry 
 
 1. Add the new game entry to [`static/data/config/games.json`](./static/data/config/games.json).
 2. Create or update the game item file in [`static/data/collection-items`](./static/data/collection-items), following the existing per-game pattern such as `wuwa.json` or `endfield.json`.
-3. Add the game asset folder under [`static/assets/images`](./static/assets/images), using a consistent slug for the new game.
+3. Add the game asset folder under [`static/assets/images`](./static/assets/images), named after the game's `key`.
 4. Add the image subfolders needed by that game's config and item data, such as character, weapon, element, or other attribute folders.
-5. Verify the config slug, item data file, and image folder naming all match.
+5. Verify the config `key`, item data file, and image folder naming all match.
 
 ## Banner Rate-Up Pools
 

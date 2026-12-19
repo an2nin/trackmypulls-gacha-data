@@ -1,5 +1,6 @@
 [
   {
+    "key": "wuwa",
     "slug": "wuwa",
     "name": "Wuthering Waves",
     "shortName": "WuWa",
@@ -319,6 +320,7 @@
     ]
   },
   {
+    "key": "endfield",
     "slug": "endfield",
     "name": "Arknights: Endfield",
     "shortName": "Endfield",
@@ -544,6 +546,7 @@
     ]
   },
   {
+    "key": "zzz",
     "slug": "zzz",
     "name": "Zenless Zone Zero",
     "shortName": "ZZZ",
@@ -870,7 +873,8 @@
     ]
   },
   {
-    "slug": "sp",
+    "key": "sp",
+    "slug": "silver-palace",
     "name": "Silver Palace",
     "shortName": "Silver Palace",
     "description": "Gacha Game",
@@ -1058,6 +1062,7 @@
     ]
   },
   {
+    "key": "hsr",
     "slug": "hsr",
     "name": "Honkai Star Rail",
     "shortName": "HSR",
