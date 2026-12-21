@@ -101,7 +101,9 @@ A banner in `games.json` can mark its top rarity as a rate-up with `rateUp`: eac
 - A plain name has been in the pool since launch.
 - `{ "name", "since" }` is a formerly limited item that joined the pool later. `since` is an ISO date, or a full time with offset when the pool changed partway through a day. Pulls of it before `since` count as wins.
 
-The admin UI's banner editor sets all of these.
+- `pityUntilFeatured: true` means only the featured item resets the pity, and the max pity guarantees it. Losing keeps the pity and doesn't guarantee the next one (Silver Palace). Leave it out when a loss guarantees the next one.
+
+The admin UI's banner editor sets all of these except `pityUntilFeatured`, which it keeps as is.
 
 ## Non-Gacha Items
 

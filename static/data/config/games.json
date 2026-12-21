@@ -1006,7 +1006,8 @@
             "Morgane",
             "Rex",
             "Tinsley"
-          ]
+          ],
+          "pityUntilFeatured": true
         },
         "showGlobalStats": true
       },
@@ -1032,7 +1033,8 @@
             "The Love and Death Mystery",
             "The Ordinance Mystery",
             "The Unrecognised Gear Mystery"
-          ]
+          ],
+          "pityUntilFeatured": true
         },
         "showGlobalStats": true
       },
