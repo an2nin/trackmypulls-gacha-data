@@ -523,6 +523,7 @@ export const BANNERS = {
           'Tinsley',
         ],
       },
+      showGlobalStats: true,
     },
     {
       id: 'limited_monologue',
@@ -548,6 +549,7 @@ export const BANNERS = {
           'The Unrecognised Gear Mystery',
         ],
       },
+      showGlobalStats: true,
     },
     {
       id: 'standard_repertoire',
