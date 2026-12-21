@@ -155,11 +155,6 @@
   ],
   "weapons": [
     {
-      "name": "Riddle of Daydreaming (I)",
-      "quality": "5",
-      "attributes": {}
-    },
-    {
       "name": "Riddle of the Other Half",
       "quality": "5",
       "attributes": {}
@@ -181,6 +176,11 @@
     },
     {
       "name": "The Cinderella Mystery",
+      "quality": "5",
+      "attributes": {}
+    },
+    {
+      "name": "The Daydream Mystery",
       "quality": "5",
       "attributes": {}
     },
