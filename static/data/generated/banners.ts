@@ -542,6 +542,7 @@ export const BANNERS = {
         itemType: 'weapons',
         loseItems: [
           'The Chivalry Mystery',
+          'The Daydream Mystery',
           'The Love and Death Mystery',
           'The Ordinance Mystery',
           'The Unrecognised Gear Mystery',
