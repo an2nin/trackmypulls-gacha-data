@@ -513,6 +513,16 @@ export const BANNERS = {
       },
       isActive: true,
       topResetPityForAll: true,
+      rateUp: {
+        itemType: 'characters',
+        loseItems: [
+          'Cynthia II',
+          'Gratia',
+          'Morgane',
+          'Rex',
+          'Tinsley',
+        ],
+      },
     },
     {
       id: 'limited_monologue',
@@ -528,6 +538,15 @@ export const BANNERS = {
       },
       isActive: true,
       topResetPityForAll: true,
+      rateUp: {
+        itemType: 'weapons',
+        loseItems: [
+          'The Chivalry Mystery',
+          'The Love and Death Mystery',
+          'The Ordinance Mystery',
+          'The Unrecognised Gear Mystery',
+        ],
+      },
     },
     {
       id: 'standard_repertoire',
