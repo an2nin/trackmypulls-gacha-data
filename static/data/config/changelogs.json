@@ -1,5 +1,20 @@
 [
   {
+    "date": "Dec 22, 2026",
+    "changes": [
+      "Redesigned the sidebar: pick a game from the icon grid and its pages show up right below",
+      "Redesigned the banner pages: pity now comes first, and the pull history fits phones and has an \"All\" filter",
+      "Fixed banners with sub-banners, like Endfield's Arsenal, sometimes opening to a blank page",
+      "Corrected Silver Palace Motive names and images"
+    ]
+  },
+  {
+    "date": "Dec 21, 2026",
+    "changes": [
+      "Added 50/50 tracking for Silver Palace's limited banners, where your 5★ pity carries over when you lose"
+    ]
+  },
+  {
     "date": "Dec 19, 2026",
     "changes": [
       "Added Silver Palace (beta): import your Revelation Pull history from the game.",
