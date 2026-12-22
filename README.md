@@ -53,6 +53,12 @@ Each game in `games.json` has two identifiers:
 
 Silver Palace, for example, has the key `sp` and the slug `silver-palace`.
 
+## Game Names
+
+- `name`: the full name.
+- `shortName`: the name players search for (e.g. `WuWa`). It's used in page titles, headings and search results.
+- `sidebarName` (optional): shown under the game's icon in the sidebar, which fits about 9 characters per line. Add it only when `shortName` is too long, like `SP` for Silver Palace.
+
 ## Contributing
 
 Contributions are intended to happen here.

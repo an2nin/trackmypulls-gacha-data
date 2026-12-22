@@ -441,6 +441,7 @@ export const GAMES = [
     slug: 'silver-palace',
     name: 'Silver Palace',
     shortName: 'Silver Palace',
+    sidebarName: 'SP',
     description: 'Gacha Game',
     gachaTerm: 'Revelation',
     image: '',
