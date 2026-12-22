@@ -9,6 +9,14 @@
       }
     },
     {
+      "name": "Anna",
+      "quality": "5",
+      "attributes": {
+        "elements": "fusion",
+        "weapons": "rectifier"
+      }
+    },
+    {
       "name": "Augusta",
       "quality": "5",
       "attributes": {
@@ -182,6 +190,14 @@
       "attributes": {
         "elements": "glacio",
         "weapons": "gauntlets"
+      }
+    },
+    {
+      "name": "Lucielle",
+      "quality": "5",
+      "attributes": {
+        "elements": "spectro",
+        "weapons": "pistols"
       }
     },
     {
@@ -642,10 +658,24 @@
       }
     },
     {
+      "name": "Meow",
+      "quality": "5",
+      "attributes": {
+        "weapons": "pistols"
+      }
+    },
+    {
       "name": "Moongazer's Sigil",
       "quality": "5",
       "attributes": {
         "weapons": "gauntlets"
+      }
+    },
+    {
+      "name": "Nightmare's Desire",
+      "quality": "5",
+      "attributes": {
+        "weapons": "rectifier"
       }
     },
     {
@@ -1024,6 +1054,13 @@
         "weapons": "rectifier"
       },
       "isNonGacha": true
+    },
+    {
+      "name": "Old Fang",
+      "quality": "4",
+      "attributes": {
+        "weapons": "broadblade"
+      }
     },
     {
       "name": "Overture",
