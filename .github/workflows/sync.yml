@@ -53,7 +53,8 @@ jobs:
         if: inputs.scope != 'assets' && matrix.target.data_path != ''
         run: |
           mkdir -p "./main-repo/${{ matrix.target.data_path }}"
-          rsync -a --delete --itemize-changes ./static/data/generated/ "./main-repo/${{ matrix.target.data_path }}/"
+          # No --delete: the target folder also holds files owned by the app (e.g. analytics.ts).
+          rsync -a --itemize-changes ./static/data/generated/ "./main-repo/${{ matrix.target.data_path }}/"
 
       - name: Commit and push
         env:
