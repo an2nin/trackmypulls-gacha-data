@@ -1,5 +1,13 @@
 [
   {
+    "date": "Dec 23, 2026",
+    "changes": [
+      "Added featured pity: see the total pulls each featured item really took, including the 50/50s you lost on the way. Tap or hover the total to see every pull in it",
+      "Shared images now show your featured pity too",
+      "Fixed missing colors next to banner names"
+    ]
+  },
+  {
     "date": "Dec 22, 2026",
     "changes": [
       "Redesigned the sidebar: pick a game from the icon grid and its pages show up right below",
