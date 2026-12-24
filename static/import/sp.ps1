@@ -9,9 +9,9 @@ a small local proxy for the length of the run:
   2. It points Windows at a proxy script (PAC) that sends ONLY the gacha history
      hosts (pd-release-*-gacha.silverpalacegame.com) through the local proxy.
      Every other connection goes direct and is never inspected.
-  3. While you open each banner in game, it reads the banner key from the request,
-     checks that the key works, and builds the import string. The string is a query
-     string, so each part is named:
+  3. While you open banners in game (one is enough, you do not need all of them), it
+     reads each banner key from the request, checks that the key works, and builds the
+     import string. The string is a query string, so each part is named:
        uid=<UID>&world=<server>&region=<region>&host=<history server>&pool_<id>=<key>&...
      (region only appears when the game reports it; there is one pool_ entry per banner)
   4. When it ends (also on Ctrl+C or an error) it restores your proxy settings
@@ -31,7 +31,8 @@ $ProgressPreference = 'SilentlyContinue'
 $discordUrl = 'https://discord.gg/DFKG4nqUD4'
 $importUrl = 'https://trackmypulls.com/en/sp/tracker/import'
 
-# The game has 5 banners; each one gets its own key.
+# The game has 5 banners; each one gets its own key. Any number of them can be imported,
+# so this only decides whether the note at the end is shown.
 $expectedBanners = 5
 
 # Every server region has its own history host on the same pattern:
@@ -512,6 +513,7 @@ function Receive-ProxyEvent {
                 GachaHost = $gachaHost
             }
             Write-Host "Captured the key of banner $key (UID $($script:Meta['role_id'])): $info" -ForegroundColor Green
+            Write-Host 'Open another banner you have pulls on, or press Enter here to finish.' -ForegroundColor DarkGray
         }
     }
 }
@@ -598,8 +600,9 @@ function Wait-ForBanners {
 
     Write-Host "`nNow go into the game and:" -ForegroundColor Yellow
     Write-Host '  1) Open Revelation Records (gacha history).'
-    Write-Host "  2) Click EACH banner in turn (all $expectedBanners), waiting for each page to load."
-    Write-Host '  3) Come back to this window and press Enter.'
+    Write-Host '  2) Click each banner you have pulls on, waiting for its page to load.'
+    Write-Host "     You do NOT need all the banners. One is enough, and you can skip any you never pulled on."
+    Write-Host '  3) Come back to this window and press Enter to finish.'
     Write-Host "`nWaiting for the gacha history page..." -ForegroundColor Yellow
 
     $start = Get-Date
@@ -665,13 +668,13 @@ function Write-Result {
     }
 
     if ($poolCount -eq 0) {
-        Write-Host "`nNone of the captured keys could be matched to a banner. Close Revelation Records, run this command again and click every banner." -ForegroundColor Red
+        Write-Host "`nNone of the captured keys could be matched to a banner. Close Revelation Records, run this command again and click the banners you want to import." -ForegroundColor Red
         return
     }
 
     $importText = Get-ImportText $importPools
     if (Copy-ToClipboard $importText) {
-        Write-Host "`nImport string ($poolCount banners) copied to clipboard. Paste it into $importUrl and click 'Import Pulls'." -ForegroundColor Green
+        Write-Host "`nImport string (banners included: $poolCount) copied to clipboard. Paste it into $importUrl and click 'Import Pulls'." -ForegroundColor Green
     }
     else {
         Write-Host "`nCould not copy to the clipboard. Copy the string below and paste it into $importUrl." -ForegroundColor Yellow
@@ -680,7 +683,7 @@ function Write-Result {
     Write-Host 'This string contains keys that can read your gacha history: do not share it. The keys only work for a limited time.' -ForegroundColor DarkGray
 
     if ($poolCount -lt $expectedBanners) {
-        Write-Host "`nThe game has $expectedBanners banners and only $poolCount were captured. To get them all, run this command again and click every banner." -ForegroundColor Yellow
+        Write-Host "`nThis string is ready to import: you do not need all the banners. Only if you missed one you have pulls on, run this command again and click all the banners you want." -ForegroundColor DarkGray
     }
 }
 
