@@ -22,8 +22,6 @@ $registryPaths = @(
 
 # Attempt to find the game installation path automatically
 Write-Host "`n`nAttempting to locate the game installation directory..." -ForegroundColor Yellow
-$gamePath = $null
-$gachaLogPathExists = $false
 
 function Decrypt-ClientLog {
     param (
@@ -72,16 +70,65 @@ function Read-SharedFileBytes {
     }
 }
 
-# Search registry entries for game installation path
+# Returns the Client.log path for an install folder, or nothing if it has no log.
+# Accepts both the outer folder and the "Wuthering Waves Game" folder inside it.
+function Find-ClientLog {
+    param (
+        [string]$Path
+    )
+
+    $root = $Path.Trim().Trim('"', "'").TrimEnd('\', '/')
+    if (!$root) {
+        return
+    }
+
+    foreach ($folder in @($root, "$root\Wuthering Waves Game")) {
+        $logPath = "$folder\Client\Saved\Logs\Client.log"
+        try {
+            if (Test-Path -LiteralPath $logPath -PathType Leaf -ErrorAction Stop) {
+                return $logPath
+            }
+        }
+        catch {
+            # Not a readable path, keep looking
+        }
+    }
+}
+
+# Returns the Steam folder and every library folder added in Steam
+function Get-SteamLibraryPaths {
+    $steamPaths = @(
+        (Get-ItemProperty -Path "Registry::HKEY_CURRENT_USER\Software\Valve\Steam" -ErrorAction SilentlyContinue).SteamPath
+        (Get-ItemProperty -Path "Registry::HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Valve\Steam" -ErrorAction SilentlyContinue).InstallPath
+    ) | Where-Object { $_ }
+
+    foreach ($steamPath in $steamPaths) {
+        $steamPath = $steamPath -replace '/', '\'
+        $steamPath
+
+        $libraryFile = "$steamPath\steamapps\libraryfolders.vdf"
+        try {
+            $libraryText = Get-Content -LiteralPath $libraryFile -Raw -Encoding UTF8 -ErrorAction Stop
+            foreach ($match in [regex]::Matches($libraryText, '"path"\s+"([^"]+)"')) {
+                $match.Groups[1].Value -replace '\\\\', '\'
+            }
+        }
+        catch {
+            # Library list missing or unreadable, the Steam folder itself is still searched
+        }
+    }
+}
+
+# Collect every folder the game might be installed in
+$candidatePaths = @()
+
+# Search registry entries for game installation path (Steam uses InstallLocation)
 foreach ($regPath in $registryPaths) {
     try {
-        $installedEntry = Get-ItemProperty -Path $regPath | Where-Object { $_.DisplayName -like "*wuthering*" }
-        if ($installedEntry) {
-            $gamePath = $installedEntry.InstallPath
-            if (Test-Path ($gamePath + '\Client\Saved\Logs\Client.log')) {
-                $gachaLogPathExists = $true
-                break
-            }
+        $installedEntries = Get-ItemProperty -Path $regPath -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -like "*wuthering*" }
+        foreach ($entry in $installedEntries) {
+            $candidatePaths += $entry.InstallPath
+            $candidatePaths += $entry.InstallLocation
         }
     }
     catch {
@@ -90,69 +137,59 @@ foreach ($regPath in $registryPaths) {
 }
 
 # Search MUI cache for game installation path
-if (!$gachaLogPathExists) {
-    $muiCachePath = "Registry::HKEY_CURRENT_USER\Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\MuiCache"
-    $filteredEntries = (Get-ItemProperty -Path $muiCachePath).PSObject.Properties | Where-Object { $_.Value -like "*wuthering*" } | Where-Object { $_.Name -like "*client-win64-shipping.exe*" }
-    if ($filteredEntries.Count -ne 0) {
-        $gamePath = ($filteredEntries[0].Name -split '\\client\\')[0]
-        if (Test-Path ($gamePath + '\Client\Saved\Logs\Client.log')) {
-            $gachaLogPathExists = $true
-        }
+$muiCachePath = "Registry::HKEY_CURRENT_USER\Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\MuiCache"
+$muiCache = Get-ItemProperty -Path $muiCachePath -ErrorAction SilentlyContinue
+if ($muiCache) {
+    $filteredEntries = $muiCache.PSObject.Properties | Where-Object { $_.Value -like "*wuthering*" -and $_.Name -like "*client-win64-shipping.exe*" }
+    foreach ($entry in $filteredEntries) {
+        $candidatePaths += ($entry.Name -split '\\client\\')[0]
     }
 }
 
 # Search firewall rules for game installation path
-if (!$gachaLogPathExists) {
-    $firewallPath = "Registry::HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\FirewallRules"
-    $filteredEntries = (Get-ItemProperty -Path $firewallPath).PSObject.Properties | Where-Object { $_.Value -like "*wuthering*" } | Where-Object { $_.Name -like "*client-win64-shipping*" }
-    if ($filteredEntries.Count -ne 0) {
-        $gamePath = (($filteredEntries[0].Value -split 'App=')[1] -split '\\client\\')[0]
-        if (Test-Path ($gamePath + '\Client\Saved\Logs\Client.log')) {
-            $gachaLogPathExists = $true
-        }
+$firewallPath = "Registry::HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\FirewallRules"
+$firewallRules = Get-ItemProperty -Path $firewallPath -ErrorAction SilentlyContinue
+if ($firewallRules) {
+    $filteredEntries = $firewallRules.PSObject.Properties | Where-Object { $_.Value -like "*wuthering*" -and $_.Name -like "*client-win64-shipping*" }
+    foreach ($entry in $filteredEntries) {
+        $candidatePaths += (($entry.Value -split 'App=')[1] -split '\\client\\')[0]
     }
+}
+
+# Search every Steam library, including ones on other drives
+foreach ($libraryPath in Get-SteamLibraryPaths) {
+    $candidatePaths += "$libraryPath\steamapps\common\Wuthering Waves"
 }
 
 # Search common installation paths
-if (!$gachaLogPathExists) {
-    $diskLetters = (Get-PSDrive).Name -match '^[a-z]$'
-    foreach ($diskLetter in $diskLetters) {
-        $commonPaths = @(
-            "$diskLetter`:\Wuthering Waves Game",
-            "$diskLetter`:\Wuthering Waves\Wuthering Waves Game",
-            "$diskLetter`:\Program Files\Epic Games\WutheringWavesj3oFh\Wuthering Waves Game",
-            "$diskLetter`:\SteamLibrary\steamapps\common\Wuthering Waves"
-        )
-
-        foreach ($path in $commonPaths) {
-            if (Test-Path ($path + '\Client\Saved\Logs\Client.log')) {
-                $gamePath = $path
-                $gachaLogPathExists = $true
-                break
-            }
-        }
-
-        if ($gachaLogPathExists) {
-            break
-        }
-    }
+$diskLetters = (Get-PSDrive).Name -match '^[a-z]$'
+foreach ($diskLetter in $diskLetters) {
+    $candidatePaths += "$diskLetter`:\Wuthering Waves"
+    $candidatePaths += "$diskLetter`:\Wuthering Waves Game"
+    $candidatePaths += "$diskLetter`:\Program Files\Epic Games\WutheringWavesj3oFh"
+    $candidatePaths += "$diskLetter`:\SteamLibrary\steamapps\common\Wuthering Waves"
+    $candidatePaths += "$diskLetter`:\Steam\steamapps\common\Wuthering Waves"
 }
 
+# If there is more than one install, use the one that was played last
+$gachaLogPath = $candidatePaths |
+    ForEach-Object { Find-ClientLog $_ } |
+    Sort-Object { (Get-Item -LiteralPath $_).LastWriteTime } -Descending |
+    Select-Object -First 1
+
 # Prompt user for manual input if game installation path not found
-while (!$gachaLogPathExists) {
+while (!$gachaLogPath) {
     Write-Host "Game installation directory not found or log files missing. Please enter the game installation path or join our Discord server for assistance: https://discord.gg/DFKG4nqUD4"
     Write-Host "Common installation paths:" -ForegroundColor Yellow
     Write-Host "  C:\Wuthering Waves"
     Write-Host "  C:\Wuthering Waves\Wuthering Waves Game"
     Write-Host "  C:\Program Files\Epic Games\WutheringWavesj3oFh"
+    Write-Host "  D:\SteamLibrary\steamapps\common\Wuthering Waves"
     $manualPath = Read-Host "Path"
 
     if ($manualPath) {
-        $gamePath = $manualPath
-        if (Test-Path ($gamePath + '\Client\Saved\Logs\Client.log')) {
-            $gachaLogPathExists = $true
-        }
-        else {
+        $gachaLogPath = Find-ClientLog $manualPath
+        if (!$gachaLogPath) {
             Write-Host "Could not find log files in the specified path. Please try again or join our Discord server for assistance." -ForegroundColor Red
         }
     }
@@ -161,13 +198,10 @@ while (!$gachaLogPathExists) {
     }
 }
 
-# Define log file paths
-$gachaLogPath = $gamePath + '\Client\Saved\Logs\Client.log'
-
 # Search for Convene History URL in log files
 $gachaUrlEntry = $null
 
-if (Test-Path $gachaLogPath) {
+if (Test-Path -LiteralPath $gachaLogPath) {
     try {
         $encryptedBytes = Read-SharedFileBytes $gachaLogPath
         $decryptedBytes = Decrypt-ClientLog $encryptedBytes
