@@ -42,7 +42,7 @@ This repository may be useful if you are looking for:
 - `static/data/global-stats`: per-game community stats (`{game}.json`), committed daily by `trackmypulls-api`'s cron. Do not edit by hand; they are overwritten on the next run
 - [`static/data/generated`](./static/data/generated): TS built from `static/data/config` by `npm run generate:ts`. Do not edit by hand; edit the JSON in `config` instead
 - [`static/assets/images`](./static/assets/images): per-game visual assets used by the frontend
-- [`static/import`](./static/import): per-game PowerShell import scripts (`{game}.ps1`) that the frontend tells users to run. Silver Palace has two: `sp.ps1` reads the keys through a temporary local proxy, `sp-login.ps1` gets them with the player's saved game login
+- [`static/import`](./static/import): per-game PowerShell import scripts (`{game}.ps1`) that the frontend tells users to run. Silver Palace has two: `sp.ps1` reads the keys through a temporary local proxy, `sp-quick.ps1` gets them with the player's saved game login
 
 ## Game Key and Slug
 
