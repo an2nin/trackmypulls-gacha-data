@@ -1,5 +1,12 @@
 [
   {
+    "date": "Dec 26, 2026",
+    "changes": [
+      "Added a quick import for Silver Palace: it gets your banners automatically, using the login the game saved on your PC, so you don't have to open them in game",
+      "Made the other Silver Palace import script clearer: you don't need to open all the banners, just the ones you have pulls on"
+    ]
+  },
+  {
     "date": "Dec 23, 2026",
     "changes": [
       "Added featured pity: see the total pulls each featured item really took, including the 50/50s you lost on the way. Tap or hover the total to see every pull in it",
