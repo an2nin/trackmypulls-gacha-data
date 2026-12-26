@@ -16,7 +16,6 @@ the game's servers for them, using the login the game saved on this PC:
 
 Your saved login is only sent to the game's own login server. It is never shown, never
 saved anywhere, never sent to TrackMyPulls, and it is not part of the import string.
-The script asks for your permission first and reads nothing unless you type Y.
 
 This is the automatic version. sp.ps1 gets the same keys without using your saved login:
 it reads them through a temporary local proxy while you open the banners in game.
@@ -773,34 +772,16 @@ function Write-Result {
     }
 }
 
-# Explains what the script is about to do. Only an explicit Y counts as permission.
-function Confirm-LoginUse {
-    Write-Host "`n`nThis script uses your saved Silver Palace login to get your gacha history keys." -ForegroundColor Yellow
-    Write-Host '  - It reads the login the game saved on this PC. It does not ask for your password.'
-    Write-Host "  - It sends that login only to the game's own login server (login.elementagames.com)."
-    Write-Host '  - It never sends your login to TrackMyPulls, and never shows or saves it.'
-    Write-Host '  - It copies an import string with your UID, server and history keys to your clipboard.'
-    Write-Host 'TrackMyPulls is unofficial and not approved by Elementa Games. Use it at your own risk.' -ForegroundColor DarkGray
-
-    $answer = Read-Host "`nType Y and press Enter to continue, or just press Enter to cancel"
-    return ("$answer".Trim() -in @('y', 'yes'))
-}
-
 function Invoke-Main {
     $ErrorActionPreference = 'Stop'
 
     try {
-        if (-not (Confirm-LoginUse)) {
-            Write-Host "`nCancelled. Your login was not read and nothing was sent." -ForegroundColor Yellow
-            return
-        }
-
         Add-Type -AssemblyName System.Security
         if (-not ('TmpSpGcm' -as [type])) {
             Add-Type -TypeDefinition $helperSource -Language CSharp
         }
 
-        Write-Host "`nLooking for your Silver Palace login on this PC..." -ForegroundColor Yellow
+        Write-Host "`n`nLooking for your Silver Palace login on this PC..." -ForegroundColor Yellow
         $login = Find-SavedLogin
         $character = Select-Character (Get-Characters $login)
         if (-not $servers.ContainsKey($character.WorldId)) {
