@@ -567,6 +567,7 @@ export const BANNERS = {
       },
       isActive: true,
       topResetPityForAll: true,
+      showGlobalStats: true,
     },
     {
       id: 'standard_monologue',
@@ -582,6 +583,7 @@ export const BANNERS = {
       },
       isActive: true,
       topResetPityForAll: true,
+      showGlobalStats: true,
     },
     {
       id: 'debut',
@@ -597,6 +599,7 @@ export const BANNERS = {
       },
       isActive: true,
       topResetPityForAll: true,
+      showGlobalStats: true,
     },
   ],
   hsr: [
