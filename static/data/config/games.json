@@ -1052,7 +1052,8 @@
           "5": 80
         },
         "isActive": true,
-        "topResetPityForAll": true
+        "topResetPityForAll": true,
+        "showGlobalStats": true
       },
       {
         "id": "standard_monologue",
@@ -1067,7 +1068,8 @@
           "5": 80
         },
         "isActive": true,
-        "topResetPityForAll": true
+        "topResetPityForAll": true,
+        "showGlobalStats": true
       },
       {
         "id": "debut",
@@ -1082,7 +1084,8 @@
           "5": 50
         },
         "isActive": true,
-        "topResetPityForAll": true
+        "topResetPityForAll": true,
+        "showGlobalStats": true
       }
     ]
   },
