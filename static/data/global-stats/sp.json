@@ -1,0 +1,1558 @@
+{
+  "game": "sp",
+  "updatedAt": "2026-12-29T08:39:20.970Z",
+  "summary": {
+    "players": 532,
+    "totalPulls": 121164,
+    "topRarityPulls": 2312,
+    "estimated": {
+      "players": 596,
+      "totalPulls": 142887,
+      "topRarityPulls": 2724,
+      "coverage": 0.992
+    }
+  },
+  "banners": {
+    "limited_repertoire": {
+      "players": 510,
+      "totalPulls": 45766,
+      "rarities": {
+        "4": {
+          "count": 5790,
+          "rate": 12.65,
+          "avgPity": 7.2,
+          "pityDistribution": [
+            502,
+            389,
+            378,
+            319,
+            339,
+            286,
+            268,
+            214,
+            237,
+            2858
+          ]
+        },
+        "5": {
+          "count": 923,
+          "rate": 2.02,
+          "avgPity": 41.6,
+          "pityDistribution": [
+            25,
+            20,
+            21,
+            24,
+            20,
+            19,
+            15,
+            12,
+            17,
+            13,
+            15,
+            16,
+            13,
+            14,
+            18,
+            17,
+            11,
+            17,
+            11,
+            15,
+            11,
+            10,
+            12,
+            9,
+            12,
+            9,
+            9,
+            7,
+            5,
+            4,
+            6,
+            8,
+            8,
+            7,
+            12,
+            10,
+            8,
+            5,
+            11,
+            5,
+            10,
+            6,
+            11,
+            5,
+            6,
+            3,
+            6,
+            13,
+            3,
+            7,
+            2,
+            7,
+            3,
+            3,
+            4,
+            5,
+            8,
+            10,
+            4,
+            6,
+            4,
+            6,
+            1,
+            3,
+            4,
+            6,
+            4,
+            3,
+            4,
+            2,
+            2,
+            0,
+            6,
+            8,
+            11,
+            14,
+            21,
+            16,
+            15,
+            13,
+            15,
+            14,
+            19,
+            18,
+            16,
+            15,
+            8,
+            10,
+            8,
+            10,
+            3,
+            6,
+            2,
+            1,
+            3,
+            3,
+            4,
+            0,
+            0,
+            2
+          ]
+        }
+      },
+      "fiftyFifty": {
+        "won": 522,
+        "lost": 220,
+        "winRate": 70.35
+      },
+      "topItems": [
+        {
+          "name": "Cinderella",
+          "category": "c",
+          "quality": 5,
+          "count": 695,
+          "share": 75.3
+        },
+        {
+          "name": "Rex",
+          "category": "c",
+          "quality": 5,
+          "count": 62,
+          "share": 6.72
+        },
+        {
+          "name": "Gratia",
+          "category": "c",
+          "quality": 5,
+          "count": 46,
+          "share": 4.98
+        },
+        {
+          "name": "Morgane",
+          "category": "c",
+          "quality": 5,
+          "count": 42,
+          "share": 4.55
+        },
+        {
+          "name": "Cynthia II",
+          "category": "c",
+          "quality": 5,
+          "count": 39,
+          "share": 4.23
+        },
+        {
+          "name": "Tinsley",
+          "category": "c",
+          "quality": 5,
+          "count": 39,
+          "share": 4.23
+        },
+        {
+          "name": "Bentham",
+          "category": "c",
+          "quality": 4,
+          "count": 1118,
+          "share": 19.31
+        },
+        {
+          "name": "Argos",
+          "category": "c",
+          "quality": 4,
+          "count": 1109,
+          "share": 19.15
+        },
+        {
+          "name": "Firtho",
+          "category": "c",
+          "quality": 4,
+          "count": 1070,
+          "share": 18.48
+        },
+        {
+          "name": "Grimm",
+          "category": "c",
+          "quality": 4,
+          "count": 291,
+          "share": 5.03
+        },
+        {
+          "name": "Captain Kaboom",
+          "category": "c",
+          "quality": 4,
+          "count": 290,
+          "share": 5.01
+        },
+        {
+          "name": "Susan",
+          "category": "c",
+          "quality": 4,
+          "count": 289,
+          "share": 4.99
+        },
+        {
+          "name": "Skink",
+          "category": "c",
+          "quality": 4,
+          "count": 283,
+          "share": 4.89
+        },
+        {
+          "name": "Cordelia",
+          "category": "c",
+          "quality": 4,
+          "count": 278,
+          "share": 4.8
+        }
+      ],
+      "estimated": {
+        "players": 574,
+        "totalPulls": 53623,
+        "topItems": [
+          {
+            "name": "Cinderella",
+            "category": "c",
+            "quality": 5,
+            "count": 812,
+            "share": 75.12
+          },
+          {
+            "name": "Rex",
+            "category": "c",
+            "quality": 5,
+            "count": 71,
+            "share": 6.6
+          },
+          {
+            "name": "Gratia",
+            "category": "c",
+            "quality": 5,
+            "count": 57,
+            "share": 5.28
+          },
+          {
+            "name": "Morgane",
+            "category": "c",
+            "quality": 5,
+            "count": 49,
+            "share": 4.52
+          },
+          {
+            "name": "Cynthia II",
+            "category": "c",
+            "quality": 5,
+            "count": 48,
+            "share": 4.43
+          },
+          {
+            "name": "Tinsley",
+            "category": "c",
+            "quality": 5,
+            "count": 44,
+            "share": 4.05
+          },
+          {
+            "name": "Bentham",
+            "category": "c",
+            "quality": 4,
+            "count": 1304,
+            "share": 19.22
+          },
+          {
+            "name": "Argos",
+            "category": "c",
+            "quality": 4,
+            "count": 1299,
+            "share": 19.14
+          },
+          {
+            "name": "Firtho",
+            "category": "c",
+            "quality": 4,
+            "count": 1262,
+            "share": 18.6
+          },
+          {
+            "name": "Captain Kaboom",
+            "category": "c",
+            "quality": 4,
+            "count": 346,
+            "share": 5.09
+          },
+          {
+            "name": "Grimm",
+            "category": "c",
+            "quality": 4,
+            "count": 345,
+            "share": 5.08
+          },
+          {
+            "name": "Cordelia",
+            "category": "c",
+            "quality": 4,
+            "count": 336,
+            "share": 4.95
+          },
+          {
+            "name": "Susan",
+            "category": "c",
+            "quality": 4,
+            "count": 332,
+            "share": 4.9
+          },
+          {
+            "name": "Alf",
+            "category": "c",
+            "quality": 4,
+            "count": 327,
+            "share": 4.83
+          }
+        ],
+        "coverage": 0.992
+      }
+    },
+    "limited_monologue": {
+      "players": 474,
+      "totalPulls": 24311,
+      "rarities": {
+        "4": {
+          "count": 3096,
+          "rate": 12.73,
+          "avgPity": 7.1,
+          "pityDistribution": [
+            237,
+            229,
+            227,
+            178,
+            154,
+            169,
+            129,
+            139,
+            131,
+            1503
+          ]
+        },
+        "5": {
+          "count": 452,
+          "rate": 1.86,
+          "avgPity": 41.8,
+          "pityDistribution": [
+            2,
+            7,
+            13,
+            6,
+            13,
+            9,
+            10,
+            9,
+            7,
+            6,
+            3,
+            11,
+            8,
+            7,
+            7,
+            5,
+            6,
+            8,
+            3,
+            8,
+            7,
+            5,
+            4,
+            7,
+            6,
+            5,
+            4,
+            2,
+            6,
+            4,
+            6,
+            3,
+            5,
+            7,
+            1,
+            7,
+            4,
+            3,
+            6,
+            2,
+            3,
+            3,
+            3,
+            2,
+            0,
+            2,
+            1,
+            2,
+            1,
+            2,
+            2,
+            5,
+            2,
+            1,
+            1,
+            1,
+            3,
+            4,
+            2,
+            2,
+            3,
+            4,
+            0,
+            2,
+            3,
+            5,
+            9,
+            7,
+            4,
+            9,
+            8,
+            7,
+            7,
+            8,
+            11,
+            5,
+            8,
+            7,
+            10,
+            51
+          ]
+        }
+      },
+      "fiftyFifty": {
+        "won": 279,
+        "lost": 103,
+        "winRate": 73.04
+      },
+      "topItems": [
+        {
+          "name": "The Burning Stone Mystery",
+          "category": "w",
+          "quality": 5,
+          "count": 347,
+          "share": 76.77
+        },
+        {
+          "name": "The Ordinance Mystery",
+          "category": "w",
+          "quality": 5,
+          "count": 28,
+          "share": 6.19
+        },
+        {
+          "name": "The Chivalry Mystery",
+          "category": "w",
+          "quality": 5,
+          "count": 22,
+          "share": 4.87
+        },
+        {
+          "name": "The Love and Death Mystery",
+          "category": "w",
+          "quality": 5,
+          "count": 22,
+          "share": 4.87
+        },
+        {
+          "name": "The Unrecognised Gear Mystery",
+          "category": "w",
+          "quality": 5,
+          "count": 20,
+          "share": 4.42
+        },
+        {
+          "name": "The Daydream Mystery",
+          "category": "w",
+          "quality": 5,
+          "count": 13,
+          "share": 2.88
+        },
+        {
+          "name": "The Duplicity Mystery",
+          "category": "w",
+          "quality": 4,
+          "count": 599,
+          "share": 19.35
+        },
+        {
+          "name": "The Office Mystery",
+          "category": "w",
+          "quality": 4,
+          "count": 598,
+          "share": 19.32
+        },
+        {
+          "name": "The Heart Rate Mystery",
+          "category": "w",
+          "quality": 4,
+          "count": 578,
+          "share": 18.67
+        },
+        {
+          "name": "The Buried Coffin Mystery",
+          "category": "w",
+          "quality": 4,
+          "count": 77,
+          "share": 2.49
+        },
+        {
+          "name": "The Hatching Fledgling Mystery",
+          "category": "w",
+          "quality": 4,
+          "count": 77,
+          "share": 2.49
+        },
+        {
+          "name": "The Ivory Tower Mystery",
+          "category": "w",
+          "quality": 4,
+          "count": 76,
+          "share": 2.45
+        },
+        {
+          "name": "The Prosperity Mystery",
+          "category": "w",
+          "quality": 4,
+          "count": 72,
+          "share": 2.33
+        },
+        {
+          "name": "The Formalism Mystery",
+          "category": "w",
+          "quality": 4,
+          "count": 69,
+          "share": 2.23
+        }
+      ],
+      "estimated": {
+        "players": 538,
+        "totalPulls": 28738,
+        "topItems": [
+          {
+            "name": "The Burning Stone Mystery",
+            "category": "w",
+            "quality": 5,
+            "count": 409,
+            "share": 76.57
+          },
+          {
+            "name": "The Ordinance Mystery",
+            "category": "w",
+            "quality": 5,
+            "count": 33,
+            "share": 6.1
+          },
+          {
+            "name": "The Love and Death Mystery",
+            "category": "w",
+            "quality": 5,
+            "count": 28,
+            "share": 5.14
+          },
+          {
+            "name": "The Unrecognised Gear Mystery",
+            "category": "w",
+            "quality": 5,
+            "count": 25,
+            "share": 4.76
+          },
+          {
+            "name": "The Chivalry Mystery",
+            "category": "w",
+            "quality": 5,
+            "count": 24,
+            "share": 4.57
+          },
+          {
+            "name": "The Daydream Mystery",
+            "category": "w",
+            "quality": 5,
+            "count": 15,
+            "share": 2.86
+          },
+          {
+            "name": "The Office Mystery",
+            "category": "w",
+            "quality": 4,
+            "count": 707,
+            "share": 19.31
+          },
+          {
+            "name": "The Duplicity Mystery",
+            "category": "w",
+            "quality": 4,
+            "count": 702,
+            "share": 19.17
+          },
+          {
+            "name": "The Heart Rate Mystery",
+            "category": "w",
+            "quality": 4,
+            "count": 688,
+            "share": 18.79
+          },
+          {
+            "name": "The Hatching Fledgling Mystery",
+            "category": "w",
+            "quality": 4,
+            "count": 102,
+            "share": 2.77
+          },
+          {
+            "name": "The Formalism Mystery",
+            "category": "w",
+            "quality": 4,
+            "count": 90,
+            "share": 2.44
+          },
+          {
+            "name": "The Ivory Tower Mystery",
+            "category": "w",
+            "quality": 4,
+            "count": 88,
+            "share": 2.39
+          },
+          {
+            "name": "The Buried Coffin Mystery",
+            "category": "w",
+            "quality": 4,
+            "count": 84,
+            "share": 2.28
+          },
+          {
+            "name": "The Prosperity Mystery",
+            "category": "w",
+            "quality": 4,
+            "count": 83,
+            "share": 2.25
+          }
+        ],
+        "coverage": 0.992
+      }
+    },
+    "standard_repertoire": {
+      "players": 509,
+      "totalPulls": 31209,
+      "rarities": {
+        "4": {
+          "count": 4303,
+          "rate": 13.79,
+          "avgPity": 6.7,
+          "pityDistribution": [
+            780,
+            237,
+            208,
+            239,
+            179,
+            194,
+            158,
+            165,
+            116,
+            2027
+          ]
+        },
+        "5": {
+          "count": 527,
+          "rate": 1.69,
+          "avgPity": 40.4,
+          "pityDistribution": [
+            4,
+            7,
+            8,
+            21,
+            7,
+            12,
+            7,
+            5,
+            10,
+            16,
+            7,
+            10,
+            10,
+            3,
+            7,
+            13,
+            10,
+            6,
+            7,
+            8,
+            3,
+            7,
+            9,
+            2,
+            6,
+            6,
+            5,
+            8,
+            4,
+            3,
+            5,
+            5,
+            6,
+            6,
+            3,
+            5,
+            4,
+            7,
+            7,
+            0,
+            2,
+            8,
+            3,
+            4,
+            4,
+            2,
+            2,
+            2,
+            7,
+            5,
+            1,
+            1,
+            4,
+            4,
+            2,
+            1,
+            3,
+            1,
+            1,
+            2,
+            1,
+            1,
+            3,
+            1,
+            2,
+            7,
+            12,
+            18,
+            19,
+            19,
+            21,
+            14,
+            16,
+            8,
+            6,
+            11,
+            7,
+            10,
+            4,
+            9
+          ]
+        }
+      },
+      "fiftyFifty": null,
+      "topItems": [
+        {
+          "name": "Tinsley",
+          "category": "c",
+          "quality": 5,
+          "count": 115,
+          "share": 21.82
+        },
+        {
+          "name": "Rex",
+          "category": "c",
+          "quality": 5,
+          "count": 108,
+          "share": 20.49
+        },
+        {
+          "name": "Cynthia II",
+          "category": "c",
+          "quality": 5,
+          "count": 107,
+          "share": 20.3
+        },
+        {
+          "name": "Morgane",
+          "category": "c",
+          "quality": 5,
+          "count": 101,
+          "share": 19.17
+        },
+        {
+          "name": "Gratia",
+          "category": "c",
+          "quality": 5,
+          "count": 96,
+          "share": 18.22
+        },
+        {
+          "name": "Alf",
+          "category": "c",
+          "quality": 4,
+          "count": 810,
+          "share": 18.82
+        },
+        {
+          "name": "Firtho",
+          "category": "c",
+          "quality": 4,
+          "count": 349,
+          "share": 8.11
+        },
+        {
+          "name": "Feys",
+          "category": "c",
+          "quality": 4,
+          "count": 341,
+          "share": 7.92
+        },
+        {
+          "name": "Skink",
+          "category": "c",
+          "quality": 4,
+          "count": 337,
+          "share": 7.83
+        },
+        {
+          "name": "Lorin",
+          "category": "c",
+          "quality": 4,
+          "count": 324,
+          "share": 7.53
+        },
+        {
+          "name": "Bentham",
+          "category": "c",
+          "quality": 4,
+          "count": 317,
+          "share": 7.37
+        },
+        {
+          "name": "Susan",
+          "category": "c",
+          "quality": 4,
+          "count": 317,
+          "share": 7.37
+        },
+        {
+          "name": "Argos",
+          "category": "c",
+          "quality": 4,
+          "count": 313,
+          "share": 7.27
+        }
+      ],
+      "estimated": {
+        "players": 573,
+        "totalPulls": 36753,
+        "topItems": [
+          {
+            "name": "Tinsley",
+            "category": "c",
+            "quality": 5,
+            "count": 133,
+            "share": 21.39
+          },
+          {
+            "name": "Rex",
+            "category": "c",
+            "quality": 5,
+            "count": 131,
+            "share": 21.07
+          },
+          {
+            "name": "Cynthia II",
+            "category": "c",
+            "quality": 5,
+            "count": 128,
+            "share": 20.58
+          },
+          {
+            "name": "Gratia",
+            "category": "c",
+            "quality": 5,
+            "count": 115,
+            "share": 18.48
+          },
+          {
+            "name": "Morgane",
+            "category": "c",
+            "quality": 5,
+            "count": 114,
+            "share": 18.48
+          },
+          {
+            "name": "Alf",
+            "category": "c",
+            "quality": 4,
+            "count": 970,
+            "share": 19.15
+          },
+          {
+            "name": "Firtho",
+            "category": "c",
+            "quality": 4,
+            "count": 410,
+            "share": 8.09
+          },
+          {
+            "name": "Skink",
+            "category": "c",
+            "quality": 4,
+            "count": 403,
+            "share": 7.95
+          },
+          {
+            "name": "Feys",
+            "category": "c",
+            "quality": 4,
+            "count": 401,
+            "share": 7.91
+          },
+          {
+            "name": "Bentham",
+            "category": "c",
+            "quality": 4,
+            "count": 381,
+            "share": 7.52
+          },
+          {
+            "name": "Lorin",
+            "category": "c",
+            "quality": 4,
+            "count": 374,
+            "share": 7.38
+          },
+          {
+            "name": "Cordelia",
+            "category": "c",
+            "quality": 4,
+            "count": 366,
+            "share": 7.22
+          },
+          {
+            "name": "Susan",
+            "category": "c",
+            "quality": 4,
+            "count": 366,
+            "share": 7.22
+          }
+        ],
+        "coverage": 0.992
+      }
+    },
+    "standard_monologue": {
+      "players": 171,
+      "totalPulls": 5780,
+      "rarities": {
+        "4": {
+          "count": 748,
+          "rate": 12.94,
+          "avgPity": 7.2,
+          "pityDistribution": [
+            57,
+            52,
+            44,
+            55,
+            39,
+            42,
+            28,
+            25,
+            24,
+            382
+          ]
+        },
+        "5": {
+          "count": 85,
+          "rate": 1.47,
+          "avgPity": 34.8,
+          "pityDistribution": [
+            2,
+            2,
+            3,
+            3,
+            3,
+            0,
+            2,
+            3,
+            4,
+            1,
+            1,
+            1,
+            1,
+            3,
+            2,
+            2,
+            0,
+            0,
+            1,
+            2,
+            0,
+            2,
+            0,
+            1,
+            2,
+            1,
+            1,
+            1,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            2,
+            1,
+            2,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            3,
+            2,
+            0,
+            2,
+            2,
+            1,
+            4,
+            0,
+            2,
+            1,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      "fiftyFifty": null,
+      "topItems": [
+        {
+          "name": "The Unrecognised Gear Mystery",
+          "category": "w",
+          "quality": 5,
+          "count": 25,
+          "share": 29.41
+        },
+        {
+          "name": "The Chivalry Mystery",
+          "category": "w",
+          "quality": 5,
+          "count": 16,
+          "share": 18.82
+        },
+        {
+          "name": "The Ordinance Mystery",
+          "category": "w",
+          "quality": 5,
+          "count": 16,
+          "share": 18.82
+        },
+        {
+          "name": "The Daydream Mystery",
+          "category": "w",
+          "quality": 5,
+          "count": 14,
+          "share": 16.47
+        },
+        {
+          "name": "The Love and Death Mystery",
+          "category": "w",
+          "quality": 5,
+          "count": 14,
+          "share": 16.47
+        },
+        {
+          "name": "The Mechanical Creations Mystery",
+          "category": "w",
+          "quality": 4,
+          "count": 40,
+          "share": 5.35
+        },
+        {
+          "name": "The Would-Be Adult Mystery",
+          "category": "w",
+          "quality": 4,
+          "count": 38,
+          "share": 5.08
+        },
+        {
+          "name": "The Silent Rain Mystery",
+          "category": "w",
+          "quality": 4,
+          "count": 37,
+          "share": 4.95
+        },
+        {
+          "name": "The Withering Violets Mystery",
+          "category": "w",
+          "quality": 4,
+          "count": 37,
+          "share": 4.95
+        },
+        {
+          "name": "The Buried Coffin Mystery",
+          "category": "w",
+          "quality": 4,
+          "count": 36,
+          "share": 4.81
+        },
+        {
+          "name": "The Curiosity Mystery",
+          "category": "w",
+          "quality": 4,
+          "count": 35,
+          "share": 4.68
+        },
+        {
+          "name": "The Clever Tricks Mystery",
+          "category": "w",
+          "quality": 4,
+          "count": 34,
+          "share": 4.55
+        },
+        {
+          "name": "The Wild Ones Mystery",
+          "category": "w",
+          "quality": 4,
+          "count": 34,
+          "share": 4.55
+        }
+      ],
+      "estimated": {
+        "players": 197,
+        "totalPulls": 7200,
+        "topItems": [
+          {
+            "name": "The Unrecognised Gear Mystery",
+            "category": "w",
+            "quality": 5,
+            "count": 29,
+            "share": 27.68
+          },
+          {
+            "name": "The Daydream Mystery",
+            "category": "w",
+            "quality": 5,
+            "count": 21,
+            "share": 19.64
+          },
+          {
+            "name": "The Ordinance Mystery",
+            "category": "w",
+            "quality": 5,
+            "count": 21,
+            "share": 19.64
+          },
+          {
+            "name": "The Chivalry Mystery",
+            "category": "w",
+            "quality": 5,
+            "count": 19,
+            "share": 17.86
+          },
+          {
+            "name": "The Love and Death Mystery",
+            "category": "w",
+            "quality": 5,
+            "count": 16,
+            "share": 15.18
+          },
+          {
+            "name": "The Mechanical Creations Mystery",
+            "category": "w",
+            "quality": 4,
+            "count": 52,
+            "share": 5.54
+          },
+          {
+            "name": "The Wild Ones Mystery",
+            "category": "w",
+            "quality": 4,
+            "count": 48,
+            "share": 5.1
+          },
+          {
+            "name": "The Withering Violets Mystery",
+            "category": "w",
+            "quality": 4,
+            "count": 48,
+            "share": 5.1
+          },
+          {
+            "name": "The Buried Coffin Mystery",
+            "category": "w",
+            "quality": 4,
+            "count": 46,
+            "share": 4.89
+          },
+          {
+            "name": "The Curiosity Mystery",
+            "category": "w",
+            "quality": 4,
+            "count": 46,
+            "share": 4.89
+          },
+          {
+            "name": "The Silent Rain Mystery",
+            "category": "w",
+            "quality": 4,
+            "count": 45,
+            "share": 4.78
+          },
+          {
+            "name": "The Would-Be Adult Mystery",
+            "category": "w",
+            "quality": 4,
+            "count": 45,
+            "share": 4.78
+          },
+          {
+            "name": "The Primordial Mother Mystery",
+            "category": "w",
+            "quality": 4,
+            "count": 42,
+            "share": 4.45
+          }
+        ],
+        "coverage": 0.991
+      }
+    },
+    "debut": {
+      "players": 311,
+      "totalPulls": 14098,
+      "rarities": {
+        "4": {
+          "count": 1703,
+          "rate": 12.08,
+          "avgPity": 7.3,
+          "pityDistribution": [
+            124,
+            130,
+            93,
+            111,
+            78,
+            92,
+            63,
+            54,
+            53,
+            905
+          ]
+        },
+        "5": {
+          "count": 325,
+          "rate": 2.31,
+          "avgPity": 38.5,
+          "pityDistribution": [
+            4,
+            3,
+            5,
+            4,
+            3,
+            7,
+            4,
+            3,
+            5,
+            4,
+            1,
+            2,
+            4,
+            1,
+            2,
+            3,
+            2,
+            3,
+            6,
+            6,
+            3,
+            2,
+            2,
+            3,
+            0,
+            4,
+            4,
+            2,
+            2,
+            0,
+            2,
+            3,
+            0,
+            2,
+            1,
+            4,
+            1,
+            0,
+            4,
+            1,
+            3,
+            0,
+            2,
+            1,
+            2,
+            1,
+            0,
+            3,
+            1,
+            200
+          ]
+        }
+      },
+      "fiftyFifty": null,
+      "topItems": [
+        {
+          "name": "Gratia",
+          "category": "c",
+          "quality": 5,
+          "count": 68,
+          "share": 20.92
+        },
+        {
+          "name": "Tinsley",
+          "category": "c",
+          "quality": 5,
+          "count": 67,
+          "share": 20.62
+        },
+        {
+          "name": "Cynthia II",
+          "category": "c",
+          "quality": 5,
+          "count": 65,
+          "share": 20
+        },
+        {
+          "name": "Rex",
+          "category": "c",
+          "quality": 5,
+          "count": 63,
+          "share": 19.38
+        },
+        {
+          "name": "Morgane",
+          "category": "c",
+          "quality": 5,
+          "count": 62,
+          "share": 19.08
+        },
+        {
+          "name": "Feys",
+          "category": "c",
+          "quality": 4,
+          "count": 155,
+          "share": 9.1
+        },
+        {
+          "name": "Firtho",
+          "category": "c",
+          "quality": 4,
+          "count": 151,
+          "share": 8.87
+        },
+        {
+          "name": "Bentham",
+          "category": "c",
+          "quality": 4,
+          "count": 149,
+          "share": 8.75
+        },
+        {
+          "name": "Argos",
+          "category": "c",
+          "quality": 4,
+          "count": 147,
+          "share": 8.63
+        },
+        {
+          "name": "Cordelia",
+          "category": "c",
+          "quality": 4,
+          "count": 144,
+          "share": 8.46
+        },
+        {
+          "name": "Captain Kaboom",
+          "category": "c",
+          "quality": 4,
+          "count": 142,
+          "share": 8.34
+        },
+        {
+          "name": "Susan",
+          "category": "c",
+          "quality": 4,
+          "count": 142,
+          "share": 8.34
+        },
+        {
+          "name": "Gucia",
+          "category": "c",
+          "quality": 4,
+          "count": 139,
+          "share": 8.16
+        }
+      ],
+      "estimated": {
+        "players": 363,
+        "totalPulls": 16573,
+        "topItems": [
+          {
+            "name": "Gratia",
+            "category": "c",
+            "quality": 5,
+            "count": 81,
+            "share": 21.2
+          },
+          {
+            "name": "Tinsley",
+            "category": "c",
+            "quality": 5,
+            "count": 81,
+            "share": 21.2
+          },
+          {
+            "name": "Morgane",
+            "category": "c",
+            "quality": 5,
+            "count": 75,
+            "share": 19.57
+          },
+          {
+            "name": "Cynthia II",
+            "category": "c",
+            "quality": 5,
+            "count": 74,
+            "share": 19.29
+          },
+          {
+            "name": "Rex",
+            "category": "c",
+            "quality": 5,
+            "count": 71,
+            "share": 18.75
+          },
+          {
+            "name": "Firtho",
+            "category": "c",
+            "quality": 4,
+            "count": 197,
+            "share": 9.82
+          },
+          {
+            "name": "Feys",
+            "category": "c",
+            "quality": 4,
+            "count": 187,
+            "share": 9.32
+          },
+          {
+            "name": "Captain Kaboom",
+            "category": "c",
+            "quality": 4,
+            "count": 175,
+            "share": 8.72
+          },
+          {
+            "name": "Susan",
+            "category": "c",
+            "quality": 4,
+            "count": 170,
+            "share": 8.47
+          },
+          {
+            "name": "Bentham",
+            "category": "c",
+            "quality": 4,
+            "count": 169,
+            "share": 8.42
+          },
+          {
+            "name": "Argos",
+            "category": "c",
+            "quality": 4,
+            "count": 166,
+            "share": 8.27
+          },
+          {
+            "name": "Alf",
+            "category": "c",
+            "quality": 4,
+            "count": 158,
+            "share": 7.92
+          },
+          {
+            "name": "Gucia",
+            "category": "c",
+            "quality": 4,
+            "count": 158,
+            "share": 7.92
+          }
+        ],
+        "coverage": 0.995
+      }
+    }
+  },
+  "methodology": {
+    "stalePlayers": 0,
+    "medianDaysSinceImport": 3,
+    "halfLifeWeeks": 52
+  }
+}
