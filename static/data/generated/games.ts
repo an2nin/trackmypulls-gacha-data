@@ -449,7 +449,7 @@ export const GAMES = [
     developer: 'Happy Elements',
     status: 'beta',
     features: {
-      globalStats: false,
+      globalStats: true,
       import: true,
       allowImportRefresh: false,
       manualEntry: false,
