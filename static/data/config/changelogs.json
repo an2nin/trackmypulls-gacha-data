@@ -1,5 +1,17 @@
 [
   {
+    "date": "Dec 31, 2026",
+    "changes": [
+      "Adds Screenshot methods for Android and IOS (Silver Palace)"
+    ]
+  },
+  {
+    "date": "Dec 28 2026",
+    "changes": [
+      "Adds Silver Palace global stats"
+    ]
+  },
+  {
     "date": "Dec 26, 2026",
     "changes": [
       "Added a quick import for Silver Palace: it gets your banners automatically, using the login the game saved on your PC, so you don't have to open them in game",
